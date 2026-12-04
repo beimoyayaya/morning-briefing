@@ -1,0 +1,89 @@
+{
+  "siteTitle": "工作日专属早报",
+  "subtitle": "AI 与前沿科技 · 硬科技与学术 · 商业与财经",
+  "schedule": "周一至周五 08:00 (UTC+8) 自动精选",
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI 与前沿科技",
+      "shortLabel": "AI 科技",
+      "color": "#6366f1"
+    },
+    {
+      "id": "hardware",
+      "label": "硬科技、电子与学术前沿",
+      "shortLabel": "硬科技 / 学术",
+      "color": "#0ea5e9"
+    },
+    {
+      "id": "finance",
+      "label": "商业与财经",
+      "shortLabel": "商业财经",
+      "color": "#d97706"
+    }
+  ],
+  "issues": [
+    {
+      "date": "2026-12-04",
+      "weekday": "星期五",
+      "readMinutes": 3,
+      "headline": "MiniMax 发布 2.74 万亿参数 M4；OpenAI 营收引发科技股回调；无 DSP 光互联加速",
+      "items": [
+        {
+          "id": "2026-12-04-01",
+          "category": "ai",
+          "title": "MiniMax 发布 2.74 万亿参数旗舰模型 MiniMax M4",
+          "summary": "12 月 3 日晚，MiniMax 正式推出新一代旗舰大模型 MiniMax M4。该模型采用稀疏架构，总参数量达 2.74 万亿、单 Token 激活 660 亿，支持百万级 Token 上下文窗口，并在多项海内外基准测评中表现突出。",
+          "whyItMatters": "国产超大参数 MoE 模型在长上下文与推理性价比上继续向全球第一梯队靠拢，后续可关注其 API 定价及在复杂 Agent 任务中的实测表现。",
+          "source": "财新网",
+          "url": "https://www.caixin.com/"
+        },
+        {
+          "id": "2026-12-04-02",
+          "category": "ai",
+          "title": "《Nature Machine Intelligence》揭示多模型闭环对话的「语义坍缩」风险",
+          "summary": "12 月初发表在 Nature Machine Intelligence 的一项研究表明，当多个大语言模型在封闭循环中持续互相交流（如自主辩论、多轮自博弈）时，虽然输出词汇量不断扩大，但核心语义却会迅速收缩并趋同，出现「语义坍缩（Semantic Collapse）」。",
+          "whyItMatters": "对正在搭建多 Agent 协作系统的开发者是重要警示——缺乏外部事实锚点或人工校验的纯闭环 Agent 迭代，未必能“越聊越聪明”。",
+          "source": "Nature Machine Intelligence / ExplainX",
+          "url": "https://www.nature.com/natmachintell/"
+        },
+        {
+          "id": "2026-12-04-03",
+          "category": "hardware",
+          "title": "日本芯片代工厂 Rapidus 推迟超高性能 2nm AI 芯片量产计划",
+          "summary": "据最新供应链消息，日本先进晶圆代工企业 Rapidus 将调整其尖端工艺量产节奏：计划先于 2027 年下半年量产基础款 2nm 芯片，而面向超高性能 AI 芯片的高端版本量产时间将延后至 2028 财年或更晚。",
+          "whyItMatters": "再次印证了 2nm 级先进制程在良率爬坡与复杂封装上的高壁垒，短期内高端 AI 芯片代工格局仍难以被新进入者撼动。",
+          "source": "行业供应链报道",
+          "url": "https://www.semiconductor-today.com/"
+        },
+        {
+          "id": "2026-12-04-04",
+          "category": "hardware",
+          "title": "IEEE ISICAS 2026 聚焦软硬协同信号处理，数据中心光互联加速探索无 DSP 的 LPO 架构",
+          "summary": "2026 IEEE 集成电路与系统国际研讨会（ISICAS，12 月 4–6 日）聚焦软硬协同信号处理方案；与此同时，IEEE 通信学会技术趋势分析指出，为应对 AI 集群高能耗压力，线性驱动可插拔光模块（LPO）通过移除模块内的高功耗 DSP 芯片并依托交换机 ASIC 侧线性模拟信号处理，可将模块功耗降低 50% 以上。",
+          "whyItMatters": "从信号处理视角看，这是典型“系统级链路预算重构”替代单点数字补偿的工程范例，对高速互连与低功耗硬件设计颇具启发。",
+          "source": "IEEE CAS / IEEE ComSoc",
+          "url": "https://www.comsoc.org/"
+        },
+        {
+          "id": "2026-12-04-05",
+          "category": "finance",
+          "title": "OpenAI 年化营收不及内部目标，引发全球科技与芯片股回调",
+          "summary": "据《华尔街日报》等多家媒体披露，截至 11 月底，OpenAI 的年化营收停滞在约 500 亿美元，较其内部目标低近 20%。消息引发市场对 AI 巨头资本开支可持续性的担忧，12 月 4 日美股及日、韩、台等亚洲主要科技与芯片板块普遍承压回调。",
+          "whyItMatters": "资本市场对 AI 的审视正从“算力军备竞赛”彻底转向“商业化变现效率”，这可能直接影响明年科技巨头的 CapEx 节奏。",
+          "source": "Investing.com / The Guardian",
+          "url": "https://www.investing.com/"
+        },
+        {
+          "id": "2026-12-04-06",
+          "category": "finance",
+          "title": "戴尔、联想、超微等头部 AI 服务器厂商要求合同提价 25%–45%",
+          "summary": "受高带宽存储芯片与 GPU 供应趋紧叠加旺盛算力需求影响，戴尔、联想、超微电脑（Supermicro）等主要 AI 服务器制造商近期向客户提出在原合同基础上上调价格 25% 至 45%。",
+          "whyItMatters": "上游核心元器件的紧缺正在向整机和下游企业级买家强势传导，短期内将推高企业自建算力集群的 TCO（总拥有成本）。",
+          "source": "中国新闻网",
+          "url": "https://www.chinanews.com.cn/"
+        }
+      ]
+    }
+  ]
+}
