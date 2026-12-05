@@ -1,7 +1,7 @@
 {
-  "name": "工作日专属早报",
+  "name": "每日专属早报",
   "short_name": "专属早报",
-  "description": "每个工作日早上 08:00 精选 AI、硬科技与商业财经高价值资讯，3 分钟读完。",
+  "description": "每天早上 08:00 精选 AI、硬科技与商业财经高价值资讯，3 分钟读完。",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f8f7f4",

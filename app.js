@@ -7,9 +7,9 @@
 
   // Graceful fallback when opened directly via file:// without a local HTTP server
   const FALLBACK_DATA = {
-    siteTitle: "工作日专属早报",
+    siteTitle: "每日专属早报",
     subtitle: "AI 与前沿科技 · 硬科技与学术 · 商业与财经",
-    schedule: "周一至周五 08:00 (UTC+8) 自动精选",
+    schedule: "每天早上 08:00 (UTC+8) 自动精选",
     categories: [
       { id: "ai", label: "AI 与前沿科技", shortLabel: "AI 科技", color: "#6366f1" },
       { id: "hardware", label: "硬科技、电子与学术前沿", shortLabel: "硬科技 / 学术", color: "#0ea5e9" },
