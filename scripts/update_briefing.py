@@ -62,7 +62,7 @@ def strip_html(raw: str) -> str:
     text = html.unescape(raw or "")
     text = re.sub(r"<[^>]+>", " ", text)
     text = re.sub(r"\s+", " ", text).strip()
-    return text[:320]
+    return text[:160]
 
 
 def parse_datetime(raw: str | None) -> dt.datetime | None:
@@ -221,21 +221,26 @@ def build_prompt(today_str: str, weekday_zh: str, candidates: list[dict[str, str
 def call_gemini(prompt: str, api_key: str) -> dict[str, Any]:
     preferred = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
     models_to_try = []
-    for m in [preferred, "gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-latest"]:
+    for m in [preferred, "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash", "gemini-flash-latest"]:
         if m and m not in models_to_try:
             models_to_try.append(m)
 
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "temperature": 0.3,
-            "responseMimeType": "application/json",
-        },
-    }
-    body = json.dumps(payload).encode("utf-8")
-
     last_err: Exception | None = None
     for model in models_to_try:
+        gen_config: dict[str, Any] = {
+            "temperature": 0.3,
+            "responseMimeType": "application/json",
+            "maxOutputTokens": 2048,
+        }
+        # Disable hidden thinking on 2.5 models to avoid slow free-tier timeouts
+        if "2.5" in model:
+            gen_config["thinkingConfig"] = {"thinkingBudget": 0}
+
+        payload = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": gen_config,
+        }
+        body = json.dumps(payload).encode("utf-8")
         endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
         req = urllib.request.Request(
             endpoint,
@@ -244,7 +249,7 @@ def call_gemini(prompt: str, api_key: str) -> dict[str, Any]:
             method="POST",
         )
         try:
-            with urllib.request.urlopen(req, timeout=90) as resp:
+            with urllib.request.urlopen(req, timeout=120) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
             text = data["candidates"][0]["content"]["parts"][0]["text"]
             print(f"[INFO] Generated briefing using Gemini model: {model}")
@@ -386,7 +391,13 @@ def main() -> int:
             if old_item.get("title"):
                 recent_titles.append(old_item["title"])
 
-    prompt = build_prompt(today_str, weekday_zh, candidates[:60], recent_titles)
+    # Pick up to 10 balanced candidates per domain (30 total) for fast, low-token curation
+    balanced: list[dict[str, str]] = []
+    for cat in ("ai", "hardware", "finance"):
+        cat_items = [c for c in candidates if c["category_hint"] == cat][:10]
+        balanced.extend(cat_items)
+
+    prompt = build_prompt(today_str, weekday_zh, balanced or candidates[:30], recent_titles)
 
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
     openai_key = os.environ.get("OPENAI_API_KEY", "").strip()
