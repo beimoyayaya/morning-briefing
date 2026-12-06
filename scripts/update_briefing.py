@@ -219,48 +219,60 @@ def build_prompt(today_str: str, weekday_zh: str, candidates: list[dict[str, str
 
 
 def call_gemini(prompt: str, api_key: str) -> dict[str, Any]:
-    preferred = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
+    preferred = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash").strip()
     models_to_try = []
-    for m in [preferred, "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash", "gemini-flash-latest"]:
+    for m in [preferred, "gemini-3.8-flash", "gemini-flash-latest"]:
         if m and m not in models_to_try:
             models_to_try.append(m)
 
     last_err: Exception | None = None
     for model in models_to_try:
-        gen_config: dict[str, Any] = {
-            "temperature": 0.3,
-            "responseMimeType": "application/json",
-            "maxOutputTokens": 2048,
-        }
-        # Disable hidden thinking on 2.5 models to avoid slow free-tier timeouts
-        if "2.5" in model:
-            gen_config["thinkingConfig"] = {"thinkingBudget": 0}
+        # Try with thinking disabled first for fast JSON output; if HTTP 400 rejects thinkingConfig, retry without it
+        configs: list[dict[str, Any]] = [
+            {
+                "temperature": 0.3,
+                "responseMimeType": "application/json",
+                "maxOutputTokens": 4096,
+                "thinkingConfig": {"thinkingBudget": 0},
+            },
+            {
+                "temperature": 0.3,
+                "responseMimeType": "application/json",
+                "maxOutputTokens": 4096,
+            },
+        ]
 
-        payload = {
-            "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": gen_config,
-        }
-        body = json.dumps(payload).encode("utf-8")
         endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-        req = urllib.request.Request(
-            endpoint,
-            data=body,
-            headers={"Content-Type": "application/json"},
-            method="POST",
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=120) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            text = data["candidates"][0]["content"]["parts"][0]["text"]
-            print(f"[INFO] Generated briefing using Gemini model: {model}")
-            return parse_llm_json(text)
-        except urllib.error.HTTPError as exc:
-            err_body = exc.read().decode("utf-8", errors="ignore")
-            print(f"[WARN] Gemini model {model} failed (HTTP {exc.code}): {err_body[:300]}", file=sys.stderr)
-            last_err = exc
-        except Exception as exc:
-            print(f"[WARN] Gemini model {model} failed: {exc}", file=sys.stderr)
-            last_err = exc
+        for cfg_idx, gen_config in enumerate(configs):
+            payload = {
+                "contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": gen_config,
+            }
+            body = json.dumps(payload).encode("utf-8")
+            req = urllib.request.Request(
+                endpoint,
+                data=body,
+                headers={"Content-Type": "application/json"},
+                method="POST",
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=120) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                parts = data["candidates"][0]["content"]["parts"]
+                text = next((p["text"] for p in reversed(parts) if "text" in p and not p.get("thought")), parts[-1]["text"])
+                print(f"[INFO] Generated briefing using Gemini model: {model} (cfg={cfg_idx})")
+                return parse_llm_json(text)
+            except urllib.error.HTTPError as exc:
+                err_body = exc.read().decode("utf-8", errors="ignore")
+                print(f"[WARN] Gemini model {model} (cfg={cfg_idx}) failed (HTTP {exc.code}): {err_body[:300]}", file=sys.stderr)
+                last_err = exc
+                if exc.code == 400 and cfg_idx == 0:
+                    continue
+                break
+            except Exception as exc:
+                print(f"[WARN] Gemini model {model} (cfg={cfg_idx}) failed: {exc}", file=sys.stderr)
+                last_err = exc
+                break
 
     raise RuntimeError(f"All Gemini models failed. Last error: {last_err}")
 
@@ -391,13 +403,13 @@ def main() -> int:
             if old_item.get("title"):
                 recent_titles.append(old_item["title"])
 
-    # Pick up to 10 balanced candidates per domain (30 total) for fast, low-token curation
+    # Pick up to 8 balanced candidates per domain (24 total) for fast, low-token curation
     balanced: list[dict[str, str]] = []
     for cat in ("ai", "hardware", "finance"):
-        cat_items = [c for c in candidates if c["category_hint"] == cat][:10]
+        cat_items = [c for c in candidates if c["category_hint"] == cat][:8]
         balanced.extend(cat_items)
 
-    prompt = build_prompt(today_str, weekday_zh, balanced or candidates[:30], recent_titles)
+    prompt = build_prompt(today_str, weekday_zh, balanced or candidates[:24], recent_titles)
 
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
     openai_key = os.environ.get("OPENAI_API_KEY", "").strip()
