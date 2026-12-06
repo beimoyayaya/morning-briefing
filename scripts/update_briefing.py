@@ -19,6 +19,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -274,29 +275,46 @@ def call_gemini(prompt: str, api_key: str) -> dict[str, Any]:
                 "generationConfig": gen_config,
             }
             body = json.dumps(payload).encode("utf-8")
-            req = urllib.request.Request(
-                endpoint,
-                data=body,
-                headers={"Content-Type": "application/json"},
-                method="POST",
-            )
-            try:
-                with urllib.request.urlopen(req, timeout=120) as resp:
-                    data = json.loads(resp.read().decode("utf-8"))
-                parts = data["candidates"][0]["content"]["parts"]
-                text = next((p["text"] for p in reversed(parts) if "text" in p and not p.get("thought")), parts[-1]["text"])
-                print(f"[INFO] Generated briefing using Gemini model: {model} (cfg={cfg_idx})")
-                return parse_llm_json(text)
-            except urllib.error.HTTPError as exc:
-                err_body = exc.read().decode("utf-8", errors="ignore")
-                print(f"[WARN] Gemini model {model} (cfg={cfg_idx}) failed (HTTP {exc.code}): {err_body[:300]}", file=sys.stderr)
-                last_err = exc
-                if exc.code == 400 and cfg_idx == 0:
-                    continue
-                break
-            except Exception as exc:
-                print(f"[WARN] Gemini model {model} (cfg={cfg_idx}) failed: {exc}", file=sys.stderr)
-                last_err = exc
+            retry_cfg_next = False
+
+            for attempt in range(1, 4):
+                req = urllib.request.Request(
+                    endpoint,
+                    data=body,
+                    headers={"Content-Type": "application/json"},
+                    method="POST",
+                )
+                try:
+                    with urllib.request.urlopen(req, timeout=120) as resp:
+                        data = json.loads(resp.read().decode("utf-8"))
+                    parts = data["candidates"][0]["content"]["parts"]
+                    text = next((p["text"] for p in reversed(parts) if "text" in p and not p.get("thought")), parts[-1]["text"])
+                    print(f"[INFO] Generated briefing using Gemini model: {model} (cfg={cfg_idx}, attempt={attempt})")
+                    return parse_llm_json(text)
+                except urllib.error.HTTPError as exc:
+                    err_body = exc.read().decode("utf-8", errors="ignore")
+                    print(f"[WARN] Gemini model {model} (cfg={cfg_idx}, attempt={attempt}) failed (HTTP {exc.code}): {err_body[:300]}", file=sys.stderr)
+                    last_err = exc
+                    if exc.code == 400 and cfg_idx == 0:
+                        retry_cfg_next = True
+                        break
+                    if exc.code in (429, 500, 502, 503, 504) and attempt < 3:
+                        wait_s = 5 * (2 ** (attempt - 1))
+                        print(f"[INFO] Transient HTTP {exc.code}, retrying in {wait_s}s...", file=sys.stderr)
+                        time.sleep(wait_s)
+                        continue
+                    break
+                except Exception as exc:
+                    print(f"[WARN] Gemini model {model} (cfg={cfg_idx}, attempt={attempt}) failed: {exc}", file=sys.stderr)
+                    last_err = exc
+                    if attempt < 3:
+                        wait_s = 5 * attempt
+                        print(f"[INFO] Retrying in {wait_s}s...", file=sys.stderr)
+                        time.sleep(wait_s)
+                        continue
+                    break
+
+            if not retry_cfg_next:
                 break
 
     raise RuntimeError(f"All Gemini models failed. Last error: {last_err}")
