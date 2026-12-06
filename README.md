@@ -1,55 +1,35 @@
-# 工作日专属早报 · Morning Briefing Web
+# 每日专属早报 · Morning Briefing Web
 
-一个零构建依赖、移动端友好的静态早报网页端，支持直接部署到 **GitHub Pages**、**Vercel** 或 **Cloudflare Pages**，手机与电脑随时访问，并支持添加到手机主屏幕（PWA）。
+一个零构建依赖、移动端友好的静态早报网页端，部署在 GitHub Pages，并通过 **GitHub Actions + Gemini API** 实现**云端每天早上 08:00 自动更新**（即使电脑关机也会自动抓取、精选并发布）。
+
+在线地址：https://beimoyayaya.github.io/morning-briefing/
 
 ## 功能亮点
 - **三领域分类筛选**：AI 与前沿科技、硬科技/电子与学术前沿、商业与财经
-- **往期日期切换**：在 `data/briefings.json` 中追加新一期即可自动出现在日期下拉菜单
-- **本地阅读体验**：实时关键词搜索、收藏夹、已读进度记录、深浅色主题切换（`localStorage` 持久化）
-- **零构建开箱即用**：纯 HTML / CSS / JS，无打包步骤，任意静态托管平台秒级上线
+- **云端全自动每日更新**：每天早上 08:00（UTC+8）由 GitHub Actions 自动拉取 15 个中英文高价值 RSS 源，经 Gemini API 去噪精选 6 条并自动重新部署网站
+- **往期日期切换**：保留最近 60 期归档，右上角支持收藏、已读进度与深浅色主题切换
+- **PWA 支持**：在手机浏览器中选择「添加到主屏幕」，即可像原生 App 一样阅读
 
-## 快速部署到公网
+## 启用云端每天自动更新（一次性配置，约 2 分钟）
 
-### 方式 1：GitHub Pages（免费、最简单）
-1. 在 GitHub 新建一个仓库（例如 `morning-briefing`）。
-2. 将本目录（`morning-briefing-web/`）下的所有文件推送到仓库根目录：
-   ```bash
-   cd morning-briefing-web
-   git init
-   git add .
-   git commit -m "Initial morning briefing site"
-   git branch -M main
-   git remote add origin https://github.com/<你的用户名>/morning-briefing.git
-   git push -u origin main
-   ```
-3. 打开仓库的 **Settings → Pages**，在 **Build and deployment** 中选择 `Deploy from a branch`，分支选 `main`、目录选 `/ (root)`，保存后 1 分钟即可通过 `https://<你的用户名>.github.io/morning-briefing/` 访问。
+### 第 1 步：获取免费的 Gemini API Key
+1. 打开 [Google AI Studio](https://aistudio.google.com/apikey) 并登录 Google 账号。
+2. 点击 **Create API key**，复制生成的密钥。
 
-### 方式 2：Vercel / Cloudflare Pages
-- 将本目录推送到 GitHub 仓库后，在 **Vercel** 或 **Cloudflare Pages** 中导入该仓库：
-  - **Framework Preset**：选择 `Other` / `None`
-  - **Build Command**：留空
-  - **Output Directory**：`.`（根目录）
-- 点击 Deploy 即可获得公网 HTTPS 链接，之后每次更新 `data/briefings.json` 并 `git push` 都会自动重新发布。
+### 第 2 步：把 Key 填入 GitHub Secrets
+1. 打开仓库设置：https://github.com/beimoyayaya/morning-briefing/settings/secrets/actions
+2. 点击 **New repository secret**：
+   - **Name**：`GEMINI_API_KEY`
+   - **Secret**：粘贴刚才复制的 API Key
+3. 点击 **Add secret** 保存。
 
-## 如何更新每日早报内容
-只需在 `data/briefings.json` 的 `"issues"` 数组**最前面**插入新一期对象即可：
-```json
-{
-  "date": "2026-12-07",
-  "weekday": "星期一",
-  "readMinutes": 3,
-  "headline": "今日一句话总览",
-  "items": [
-    {
-      "id": "2026-12-07-01",
-      "category": "ai",
-      "title": "新闻标题",
-      "summary": "2–3 句核心摘要",
-      "whyItMatters": "为什么值得看",
-      "source": "来源媒体",
-      "url": "https://example.com"
-    }
-  ]
-}
-```
-> 可选进阶：如果你希望 Antigravity 的 `工作日专属早报` 定时任务每天早上自动把新闻写入 `data/briefings.json` 并推送到 GitHub，告诉我你的仓库地址或本地路径，我可以帮你一键联动。
+*(可选：如果你以后想改用 DeepSeek 或其他 OpenAI 兼容接口，只需改配 `OPENAI_API_KEY`，并在 Variables 中设置 `OPENAI_BASE_URL` 和 `OPENAI_MODEL` 即可。)*
+
+### 第 3 步：切换 GitHub Pages 来源为 GitHub Actions
+1. 打开：https://github.com/beimoyayaya/morning-briefing/settings/pages
+2. 在 **Build and deployment → Source** 下拉菜单中，将 `Deploy from a branch` 改为 **`GitHub Actions`**。
+
+### 第 4 步：立即手动测试一次
+1. 打开仓库的 **Actions** 标签页：https://github.com/beimoyayaya/morning-briefing/actions
+2. 点击左侧 **Daily Morning Briefing Update & Deploy** → 右侧点击 **Run workflow**。
+3. 等待约 30 秒运行变绿，刷新 https://beimoyayaya.github.io/morning-briefing/ 即可看到自动生成的最新一期早报！此后每天早上 08:00 左右都会全自动更新。
