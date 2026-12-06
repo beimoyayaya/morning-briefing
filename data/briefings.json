@@ -27,59 +27,59 @@
       "date": "2026-12-06",
       "weekday": "星期日",
       "readMinutes": 3,
-      "headline": "OpenAI与Anthropic发声回应加密漏洞风险；英伟达高管面临华盛顿审查风暴；美国立法加速能源项目审批",
+      "headline": "OpenAI与Anthropic联手推进抗密码破解；英伟达遭遇国会与SEC双重调查震荡产业链",
       "items": [
         {
           "id": "2026-12-06-01",
           "category": "ai",
-          "title": "OpenAI与Anthropic联合发布声明：未发布模型所揭示加密弱点暂无即时威胁",
-          "summary": "OpenAI与Anthropic罕见联合发文，表示在测试尚未公开的前沿AI模型时，各自独立发现了部分互联网主流密码体系的潜在脆弱性。两家机构强调该漏洞暂不对现有系统构成直接威胁，正积极通报政府安全机构，并敦促全行业加速推进NIST后量子密码学标准落地。",
-          "whyItMatters": "尖端AI对传统密码学防线的渗透能力已引发监管震动，前沿大模型安全研究正倒逼全球安全基础设施向后量子时代演进。",
+          "title": "OpenAI与Anthropic罕见发布联合声明：呼吁加速迁移至后量子密码标准",
+          "summary": "OpenAI与Anthropic联合宣布，双方在测试未发布的先进前沿AI模型时，各自独立发现了现行互联网加密体系存在的新潜在弱点，虽未构成即时威胁，但已引发联邦安全机构高度关注。两家公司明确呼吁加速采纳不受该弱点影响的NIST后量子密码标准，以应对未来AI对传统加密的冲击。",
+          "whyItMatters": "顶尖大模型展现出的密码分析潜力，正倒逼全球网络基础设施向抗量子和后量子加密加速切换。",
           "source": "OpenAI News",
           "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
         },
         {
           "id": "2026-12-06-02",
           "category": "ai",
-          "title": "微软发布 MAI Transcribe 2.5 语音识别模型，探索端到端前沿能力",
-          "summary": "微软旗下 AI 团队正式发布 MAI Transcribe 2.5 语音识别模型。该模型展示了端到端语音转写与理解的最新突破，在大规模复杂多语种和低信噪比环境下性能显著提升，引发开发者社群高度关注与讨论。",
-          "whyItMatters": "微软加速将其自研 MAI 系列模型向实际语音交互场景落地，持续推进下一代多模态基础设施与商业部署。",
-          "source": "Hacker News",
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+          "title": "YouTube更新分成规则：全面取消“全AI生成音乐”的订阅收入分成",
+          "summary": "YouTube宣布调整创作者变现政策，将彻底切断完全由AI生成的音乐曲目从订阅用户池中获取版税分成的资格。平台目前并未直接下架或完全封杀此类内容，但不再允许纯AI合成音频瓜分原属于人类艺术家的流媒体分成收入。",
+          "whyItMatters": "标志着主流流媒体平台开始在商业利益层面正式区分人类原创与纯算法生成内容，重塑AI内容版权生态。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
         },
         {
           "id": "2026-12-06-03",
           "category": "hardware",
-          "title": "OpenSSH 合并后量子混合算法补丁，全面支持 ML-DSA 87 与 ECDSA p384",
-          "summary": "OpenSSH 便携版官方代码库正式合并重要更新，新增对复合数字签名算法 ML-DSA 87 与 ECDSA p384 的原生支持。这一工程演进结合了经过验证的传统椭圆曲线与抗量子后量子标准，避免单点算法失效风险。",
-          "whyItMatters": "底层网络协议正实质性切换至混合后量子加密架构，为全球服务器远端互联筑牢抗量子计算与AI逆向破解的防线。",
+          "title": "OpenSSH引入抗量子签名支持：合并ML-DSA 87与ECDSA复合算法",
+          "summary": "针对AI与量子计算对公钥加密构成的潜在破解威胁，底层系统安全组件OpenSSH正式合并新提交，加入对复合签名算法ML-DSA 87与ECDSA p384的全面支持。该方案结合了传统椭圆曲线与后量子密码算法，确保在传统密码破译风险下依然具备前向安全性。",
+          "whyItMatters": "基础软件栈正迅速跟进后量子密码标准落地，为全球服务器远程连接与关键基础设施筑牢防线。",
           "source": "Hacker News",
           "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
         },
         {
           "id": "2026-12-06-04",
           "category": "hardware",
-          "title": "系统底层驱动大突破：开发者成功让 45 年前 DOS/Win3.1 兼容现代 NVMe 与 USB4",
-          "summary": "独立开发者针对已诞生 45 年的 DOS 与早期 Windows 3.1 架构实现重大系统级工程突破，为其编写了兼容现代 PC 的新一代底层驱动。这批驱动成功让古老操作系统在最新 x86 平台上无缝识别并驱动 NVMe SSD、USB4、雷电接口及 Intel 高保真音频。",
-          "whyItMatters": "展现了 x86 架构跨越数十年的超强向下兼容力与底层硬件抽象工程潜力，为特殊工业嵌入式与复古计算提供了全新底层支持。",
+          "title": "现代硬件反向适配突破：开发者为45年前老系统开发NVMe与USB4驱动",
+          "summary": "海外开发者成功为拥有数十年历史的DOS及Windows 3.1系统开发全新硬件兼容驱动程序，使其能在现代x86平台上直接驱动NVMe固态硬盘、USB4/雷电接口以及Intel HD音频总线。该成果展示了从1978年8086指令集演进至今现代PC底层微架构的极致向后兼容性。",
+          "whyItMatters": "证明了现代半导体指令架构跨越近半个世纪的深层兼容能力，同时为特殊工业遗留系统与硬件底层逆向提供了新参考。",
           "source": "Tom's Hardware",
           "url": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support"
         },
         {
           "id": "2026-12-06-05",
           "category": "finance",
-          "title": "黄仁勋国会闭门听证震动产业界，开源 AI 生态与英伟达治理危机发酵",
-          "summary": "英伟达 CEO 黄仁勋在华盛顿闭门听证会上因多次回避质询引发监管机构更严密审视，英伟达近期更在 SEC 文件中罕见提及管理层基调缺陷。黄仁勋作为开源 AI 的重要支持者，其面临的调查危机正在华盛顿引发对中东资本、开源权重模型及芯片供应链合规的全面警觉。",
-          "whyItMatters": "AI 算力领头羊面临空前监管高压与公司治理拷问，全球开源 AI 供应链政策可能迎来重大收紧风险。",
+          "title": "黄仁勋国会闭门听证与SEC调查持续发酵，开源AI产业情绪紧绷",
+          "summary": "在英伟达推迟季报后，SEC最新文件直指公司存在内部管理层基调问题，同时黄仁勋在国会闭门听证中回避大量提问。鉴于英伟达长期是开源生态的核心算力推手，华盛顿围绕先进AI芯片流向与开源权重的严监管风暴令整个开源开发者社区倍感焦虑。",
+          "whyItMatters": "英伟达高层动荡与监管审查已溢出至产业政策层面，可能对全球开源大模型算力获取与商业化产生深远限制。",
           "source": "CNBC Top News",
           "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
         },
         {
           "id": "2026-12-06-06",
           "category": "finance",
-          "title": "美国签署重大能源许可新法案，大幅提速电网与 AI 数据中心配套审批",
-          "summary": "美国正式签署加速能源基础设施许可审批的全新法案。该法案大幅压缩了大型输电网、可再生能源及传统发电设备的联邦环境与土地许可周期，旨在打破制约超大型 AI 数据中心扩张的电力供应瓶颈。",
-          "whyItMatters": "电力供给已成制约科技巨头 AI 军备竞赛的最大实体瓶颈，审批法案的落地将直接为数十吉瓦级算力供电项目松绑。",
+          "title": "美国签署能源项目快速审批新法案，为数据中心电力扩容扫除审批障碍",
+          "summary": "美国总统签署了加速能源基础设施审批的最新法律，大幅压缩联邦层面能源工程的环境许可与审批周期。该法案直接针对当前AI数据中心对超大规模电力的渴求，旨在缩短大型发电机组和输电电网项目的落地交付时间。",
+          "whyItMatters": "电力已成为制约AI集群扩张的核心瓶颈，审批法案的落地将直接利好AI算力基础设施与能源投资产业链。",
           "source": "CNBC Top News",
           "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
         }
