@@ -50,6 +50,7 @@ jobs:
           fi
           TODAY=$(TZ=Asia/Shanghai date +%Y-%m-%d)
           git commit -m "chore: update daily briefing ${TODAY}"
+          git pull --rebase origin main
           git push
 
   deploy-pages:
