@@ -225,6 +225,29 @@ def call_gemini(prompt: str, api_key: str) -> dict[str, Any]:
         if m and m not in models_to_try:
             models_to_try.append(m)
 
+    response_schema: dict[str, Any] = {
+        "type": "OBJECT",
+        "properties": {
+            "headline": {"type": "STRING"},
+            "items": {
+                "type": "ARRAY",
+                "items": {
+                    "type": "OBJECT",
+                    "properties": {
+                        "category": {"type": "STRING", "enum": ["ai", "hardware", "finance"]},
+                        "title": {"type": "STRING"},
+                        "summary": {"type": "STRING"},
+                        "whyItMatters": {"type": "STRING"},
+                        "source": {"type": "STRING"},
+                        "url": {"type": "STRING"},
+                    },
+                    "required": ["category", "title", "summary", "whyItMatters", "source", "url"],
+                },
+            },
+        },
+        "required": ["headline", "items"],
+    }
+
     last_err: Exception | None = None
     for model in models_to_try:
         # Try with thinking disabled first for fast JSON output; if HTTP 400 rejects thinkingConfig, retry without it
@@ -232,13 +255,15 @@ def call_gemini(prompt: str, api_key: str) -> dict[str, Any]:
             {
                 "temperature": 0.3,
                 "responseMimeType": "application/json",
-                "maxOutputTokens": 4096,
+                "responseSchema": response_schema,
+                "maxOutputTokens": 8192,
                 "thinkingConfig": {"thinkingBudget": 0},
             },
             {
                 "temperature": 0.3,
                 "responseMimeType": "application/json",
-                "maxOutputTokens": 4096,
+                "responseSchema": response_schema,
+                "maxOutputTokens": 8192,
             },
         ]
 
