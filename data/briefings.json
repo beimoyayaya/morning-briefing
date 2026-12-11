@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-11",
+      "weekday": "星期五",
+      "readMinutes": 3,
+      "headline": "闪存价格骤降预示固态硬盘迎降价潮；谷歌浏览器上线Gemini自动化AI技能；纳指期货在AI资金恐慌抛售后尝试企稳",
+      "items": [
+        {
+          "id": "2026-12-11-01",
+          "category": "ai",
+          "title": "Chrome 浏览器升级 Gemini 能力，支持自动调用已保存 AI 技能与参考文档",
+          "summary": "谷歌为 Chrome 浏览器中的 Gemini 功能迎来重磅更新。用户现在不仅可以通过对话直接让 Gemini 创建定制化操作技能，还能直接上传参考文件作为指令依托，并允许浏览器在浏览过程中自动识别并调用已保存的技能。",
+          "whyItMatters": "AI 助手正从被动的对话界面进一步深度整合至日常浏览器工作流中，推动端侧 Agent 自动化执行迈入实用阶段。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+        },
+        {
+          "id": "2026-12-11-02",
+          "category": "ai",
+          "title": "谷歌 14 年资深工程师公开辞职，抗议公司涉足军工与 AI 盲目扩张",
+          "summary": "在谷歌任职 14 年的资深工程师 Jeff Klingner 宣布公开发表辞职声明。他指责谷歌打破了此前不开发军事 AI 武器的道德底线，并抨击公司目前以“不计后果的速度进行 AI 军备竞赛”，忽视了应有的技术伦理审查。",
+          "whyItMatters": "大厂激进推进 AI 商业化与国防合作之际，内部技术骨干的道德抗议再度折射出硅谷在伦理与商业竞争间的巨大张力。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+        },
+        {
+          "id": "2026-12-11-03",
+          "category": "hardware",
+          "title": "闪存晶圆现货价格单周暴跌超 20%，消费级固态硬盘价格有望迎来大幅回落",
+          "summary": "据集邦咨询（TrendForce）最新统计，TLC 512Gb 闪存晶圆现货价格周环比降幅已超过 20%，且下行趋势还在加速。伴随各大原厂此前扩产的产能集中释放，上游供需失衡将迅速传导至终端零售市场。",
+          "whyItMatters": "存储芯片周期出现阶段性供过于求拐点，不仅有利于 PC 硬件玩家迎来装机成本下降，也将直接降低消费电子终端的整机物料成本。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online"
+        },
+        {
+          "id": "2026-12-11-04",
+          "category": "hardware",
+          "title": "Acorn 计算机联合创始人克里斯·柯里逝世，享年 80 岁：曾奠定 ARM 架构基石",
+          "summary": "英国著名科技企业家、Acorn Computers 联合创始人克里斯·柯里（Chris Curry）逝世，享年 80 岁。柯里创立的 Acorn 曾引领英国个人计算机教育浪潮，其麾下工程师更是主导研发了改变现代芯片格局的 ARM 架构。",
+          "whyItMatters": "柯里与 Acorn 的历史遗产构成了当今全球绝大多数智能手机、物联网设备乃至新型数据中心处理器的架构基石。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/computing-legend-chris-curry-passes-away-at-80-british-co-founder-of-acorn-computers-whose-engineers-would-go-on-to-develop-the-arm-architecture"
+        },
+        {
+          "id": "2026-12-11-05",
+          "category": "finance",
+          "title": "英伟达重挫逾 5% 拖累科技板块，纳指期货在 AI 资本支出恐慌抛售后温和反弹",
+          "summary": "在英伟达单日暴跌超 5% 并回吐近期全部涨幅后，美股 AI 概念股遭遇密集抛售。周五盘前纳斯达克 100 指数期货小幅微涨，交易员正试图评估市场对科技巨头 AI 资本支出回报周期的恐慌是否已经过度释放。",
+          "whyItMatters": "资本市场对 AI 叙事的估值容错率大幅收紧，对短期商业化回报与芯片供应链真实出货水平提出了更为苛刻的要求。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+        },
+        {
+          "id": "2026-12-11-06",
+          "category": "finance",
+          "title": "白宫与美联储理事库克律师交锋证据移交问题，听证会前夕双方对抗升级",
+          "summary": "最新通信记录显示，白宫在美联储理事莉莎·库克（Lisa Cook）下周一出席国会听证会前夕，正式拒绝向其法律团队提供关键证据材料。这一举动让美联储与行政部门之间的政治博弈进一步公开化。",
+          "whyItMatters": "围绕美联储高官的政治审查与司法对抗加剧，正在扰动市场对美联储独立性及未来货币政策延续性的预期。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "weekday": "星期三",
       "readMinutes": 3,
