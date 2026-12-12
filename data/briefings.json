@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-12",
+      "weekday": "星期六",
+      "readMinutes": 3,
+      "headline": "OpenAI发布新一代旗舰模型GPT-6.3 Astra；AI智能体破译显示器固件密钥破解HDMI加密；美参议院通过短期拨款法案避免政府停摆",
+      "items": [
+        {
+          "id": "2026-12-12-01",
+          "category": "ai",
+          "title": "OpenAI 正式发布新一代旗舰模型 GPT-6.3 Astra",
+          "summary": "OpenAI 宣布推出全新旗舰模型 GPT-6.3 Astra，旨在解决高难度复杂计算与深度专业工作。该模型进一步优化了处理繁重任务的推理与生成能力。",
+          "whyItMatters": "标志着前沿大模型能力再次升级，头部厂商针对高价值企业工作流与硬核任务的算力争夺进一步白热化。",
+          "source": "OpenAI News",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "id": "2026-12-12-02",
+          "category": "ai",
+          "title": "SpaceX 理念启发数据中心散热创新，初创公司 Karman 获 3.2 亿美元融资",
+          "summary": "受 SpaceX 技术理念启发的初创企业 Karman 宣布完成 3.2 亿美元融资。该公司研发的热泵机组（HPU）可处理高达 10 兆瓦热负荷，声称能以降低 10% 的能耗替代五台传统冷水机组。",
+          "whyItMatters": "AI 算力爆发式增长正导致数据中心电力与散热基础设施告急，高能效、巨型热管理方案已成资本与工程界竞相角逐的新高地。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+        },
+        {
+          "id": "2026-12-12-03",
+          "category": "hardware",
+          "title": "AI 智能体提取主流显示器固件私钥，HDMI 视频加密遭破解并录制 4K 内容",
+          "summary": "研究人员利用 AI 智能体从三星、LG 和华硕等品牌的显示器固件中提取出私钥，成功攻破了 HDMI 接口所采用的 HDCP 2.x 内容保护机制，并拦截录制了 Netflix 4K 视频流。若撤销这些涉事密钥，可能直接影响多达 303 款在用显示器型号。",
+          "whyItMatters": "揭示了端侧硬件固件在 AI 自动化分析辅助下面临的严重逆向工程风险，版权保护体系与消费电子供应链将面临大范围安全信任危机。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+        },
+        {
+          "id": "2026-12-12-04",
+          "category": "hardware",
+          "title": "博通收紧 VMware 访问策略，技术支持知识库需授权验证方可查看",
+          "summary": "博通旗下 VMware 现已要求用户必须通过“权利验证登录”（entitlement-verified logins）才能查阅官方技术支持文章与知识库。博通方面回应称此举是为了增强平台安全性。",
+          "whyItMatters": "此举进一步打破了传统 IT 行业对公共知识库开放共享的惯例，可能对企业运维成本、第三方支持生态以及中小型 IT 团队造成深远阻碍。",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/"
+        },
+        {
+          "id": "2026-12-12-05",
+          "category": "finance",
+          "title": "美参议院最后一刻通过临时拨款法案，化解联邦政府关门危机",
+          "summary": "美国参议院在最后截止期限前数小时内通过了政府短期拨款法案，化解了政府停摆风险。该法案将按照现有预算水平将联邦资金支持维持至 2027 年 3 月。",
+          "whyItMatters": "有效消除了短期内宏观政策停摆与公共开支中断对金融市场带来的系统性风险，为明年初的财政与宏观经济运行提供了缓冲期。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+        },
+        {
+          "id": "2026-12-12-06",
+          "category": "finance",
+          "title": "纳斯达克指数周五反弹 1%，但难挽全周科技股整体颓势",
+          "summary": "美股纳斯达克综合指数周五收涨 1%，在经历前期科技巨头资本支出恐慌引发的猛烈抛售后展开技术性修复。不过，尽管周五出现回暖，纳指整周依然录得累计下跌。",
+          "whyItMatters": "反映出投资者在科技巨头高估值与重度 AI 资本支出回报周期拉长之间的剧烈博弈，市场波动率在短期内预计仍将居高不下。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "weekday": "星期五",
       "readMinutes": 3,
