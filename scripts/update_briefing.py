@@ -219,9 +219,37 @@ def build_prompt(today_str: str, weekday_zh: str, candidates: list[dict[str, str
 """ + "\n".join(numbered)
 
 
+def discover_gemini_flash_models(api_key: str) -> list[str]:
+    """Query available Gemini Flash models for this key as an automatic fallback list."""
+    req = urllib.request.Request(
+        "https://generativelanguage.googleapis.com/v1beta/models",
+        headers={"x-goog-api-key": api_key},
+        method="GET",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+    except Exception as exc:
+        print(f"[WARN] Could not list Gemini models: {exc}", file=sys.stderr)
+        return []
+
+    discovered: list[str] = []
+    for m in data.get("models", []):
+        name = str(m.get("name", "")).removeprefix("models/")
+        methods = m.get("supportedGenerationMethods", [])
+        if "generateContent" not in methods:
+            continue
+        low = name.lower()
+        if "flash" in low and not any(bad in low for bad in ("tts", "image", "audio", "live", "embedding", "1.5", "2.0")):
+            discovered.append(name)
+    # Prefer newer versions first
+    discovered.sort(reverse=True)
+    return discovered[:5]
+
+
 def call_gemini(prompt: str, api_key: str) -> dict[str, Any]:
     preferred = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash").strip()
-    models_to_try = []
+    models_to_try: list[str] = []
     for m in [preferred, "gemini-3.8-flash", "gemini-flash-latest"]:
         if m and m not in models_to_try:
             models_to_try.append(m)
@@ -250,8 +278,18 @@ def call_gemini(prompt: str, api_key: str) -> dict[str, Any]:
     }
 
     last_err: Exception | None = None
-    for model in models_to_try:
-        # Try with thinking disabled first for fast JSON output; if HTTP 400 rejects thinkingConfig, retry without it
+    tried: set[str] = set()
+    discovered_loaded = False
+    idx = 0
+
+    while idx < len(models_to_try):
+        model = models_to_try[idx]
+        idx += 1
+        if model in tried:
+            continue
+        tried.add(model)
+
+        # Try with thinking disabled first for fast JSON output; fallback cleanly if 400 rejects thinkingConfig/schema
         configs: list[dict[str, Any]] = [
             {
                 "temperature": 0.3,
@@ -263,12 +301,11 @@ def call_gemini(prompt: str, api_key: str) -> dict[str, Any]:
             {
                 "temperature": 0.3,
                 "responseMimeType": "application/json",
-                "responseSchema": response_schema,
                 "maxOutputTokens": 8192,
             },
         ]
 
-        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         for cfg_idx, gen_config in enumerate(configs):
             payload = {
                 "contents": [{"parts": [{"text": prompt}]}],
@@ -281,15 +318,22 @@ def call_gemini(prompt: str, api_key: str) -> dict[str, Any]:
                 req = urllib.request.Request(
                     endpoint,
                     data=body,
-                    headers={"Content-Type": "application/json"},
+                    headers={
+                        "Content-Type": "application/json",
+                        "x-goog-api-key": api_key,
+                    },
                     method="POST",
                 )
                 try:
-                    with urllib.request.urlopen(req, timeout=120) as resp:
+                    with urllib.request.urlopen(req, timeout=45) as resp:
                         data = json.loads(resp.read().decode("utf-8"))
-                    parts = data["candidates"][0]["content"]["parts"]
+                    candidate = data["candidates"][0]
+                    finish_reason = candidate.get("finishReason", "UNKNOWN")
+                    parts = candidate.get("content", {}).get("parts", [])
+                    if not parts:
+                        raise ValueError(f"Empty content parts (finishReason={finish_reason})")
                     text = next((p["text"] for p in reversed(parts) if "text" in p and not p.get("thought")), parts[-1]["text"])
-                    print(f"[INFO] Generated briefing using Gemini model: {model} (cfg={cfg_idx}, attempt={attempt})")
+                    print(f"[INFO] Generated briefing using Gemini model: {model} (cfg={cfg_idx}, attempt={attempt}, finish={finish_reason})")
                     return parse_llm_json(text)
                 except urllib.error.HTTPError as exc:
                     err_body = exc.read().decode("utf-8", errors="ignore")
@@ -308,7 +352,7 @@ def call_gemini(prompt: str, api_key: str) -> dict[str, Any]:
                     print(f"[WARN] Gemini model {model} (cfg={cfg_idx}, attempt={attempt}) failed: {exc}", file=sys.stderr)
                     last_err = exc
                     if attempt < 3:
-                        wait_s = 5 * attempt
+                        wait_s = 4 * attempt
                         print(f"[INFO] Retrying in {wait_s}s...", file=sys.stderr)
                         time.sleep(wait_s)
                         continue
@@ -316,6 +360,14 @@ def call_gemini(prompt: str, api_key: str) -> dict[str, Any]:
 
             if not retry_cfg_next:
                 break
+
+        # If initial models all failed, dynamically discover other available Flash models on this API key
+        if idx >= len(models_to_try) and not discovered_loaded:
+            discovered_loaded = True
+            extra = [m for m in discover_gemini_flash_models(api_key) if m not in tried]
+            if extra:
+                print(f"[INFO] Discovered fallback Gemini models: {extra}")
+                models_to_try.extend(extra)
 
     raise RuntimeError(f"All Gemini models failed. Last error: {last_err}")
 
@@ -411,11 +463,17 @@ def validate_and_normalize(raw: dict[str, Any], today_str: str, weekday_zh: str,
 def main() -> int:
     parser = argparse.ArgumentParser(description="Update daily morning briefing JSON.")
     parser.add_argument("--dry-run", action="store_true", help="Only fetch RSS candidates and print summary without calling LLM or writing files.")
+    parser.add_argument("--skip-if-exists", action="store_true", help="Exit 0 immediately if today's date already exists in data/briefings.json.")
     args = parser.parse_args()
 
     now = dt.datetime.now(TZ_SHANGHAI)
     today_str = now.strftime("%Y-%m-%d")
     weekday_zh = WEEKDAYS_ZH[now.weekday()]
+
+    briefings = json.loads(BRIEFINGS_PATH.read_text(encoding="utf-8"))
+    if args.skip_if_exists and any(iss.get("date") == today_str for iss in briefings.get("issues", [])):
+        print(f"[INFO] Briefing for {today_str} already exists. Skipping duplicate scheduled run.")
+        return 0
 
     print(f"[INFO] Running briefing updater for {today_str} ({weekday_zh})")
     candidates = collect_candidates(now=now, hours=36)
@@ -437,7 +495,6 @@ def main() -> int:
             print(f"  - [{sample['category_hint']}] ({sample['source']}) {sample['title']}")
         return 0
 
-    briefings = json.loads(BRIEFINGS_PATH.read_text(encoding="utf-8"))
     recent_titles: list[str] = []
     for old_issue in briefings.get("issues", [])[:3]:
         if old_issue.get("date") == today_str:
