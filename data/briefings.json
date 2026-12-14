@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-14",
+      "weekday": "星期一",
+      "readMinutes": 3,
+      "headline": "F1 将引入 GPU 与机器学习测试；中芯国际联合创始人称中国先进制程落后台积电 5 至 6 年；特朗普称美印贸易协议接近达成",
+      "items": [
+        {
+          "id": "2026-12-14-01",
+          "category": "ai",
+          "title": "Anthropic 调研显示，AI 安全性是 Claude 用户当前最大的诉求",
+          "summary": "Anthropic 近期针对近 50 万名 Claude 及 Claude Code 用户展开大规模调研，收集了关于 AI 如何影响日常生活以及用户对公司未来期望的反馈。结果显示，AI 的安全性与合规监管是用户群体中最受关注的核心诉求。",
+          "whyItMatters": "在大模型走向深度应用的背景下，用户的安全关切将直接倒逼头部 AI 厂商在产品迭代中平衡性能与安全性。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        },
+        {
+          "id": "2026-12-14-02",
+          "category": "ai",
+          "title": "研究发现：游玩《俄罗斯方块》等电子游戏有助于削弱 AI 自动化网络攻击",
+          "summary": "安全研究人员在探索应对日益严峻的 AI 驱动型网络攻击时，发现了一种不寻常的辅助干预手段——通过游玩类似《俄罗斯方块》等视频游戏来干扰相关攻击的链条。该研究揭示了特定认知负荷对复杂自动化对抗过程的潜在阻碍作用。",
+          "whyItMatters": "为构建新型网络安全防御体系和人机协同防护策略提供了极具跨界启发的新思路。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        },
+        {
+          "id": "2026-12-14-03",
+          "category": "hardware",
+          "title": "F1 赛车将结束纯 CPU 时代，计划于 2028 年引入 GPU 与机器学习",
+          "summary": "国际汽联（FIA）宣布拥抱 AI 技术，正式允许 F1 车队在计算流体力学（CFD）测试中使用 GPU 和机器学习技术。新规设定了 125 千瓦的 TDP 测试限制，将使未来的软硬件优化竞争进入全新阶段。",
+          "whyItMatters": "此举标志着顶级赛车运动在空气动力学研发领域全面拥抱 AI，将极大地加速高性能计算在工程模拟中的渗透。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition"
+        },
+        {
+          "id": "2026-12-14-04",
+          "category": "hardware",
+          "title": "中芯国际联合创始人：中国先进制程目前落后台积电 5 到 6 年",
+          "summary": "中芯国际联合创始人谢志峰在接受腾讯新闻采访时表示，受制于半导体制造设备的外部限制，中国内地的先进芯片制造水平目前落后于台积电 5 到 6 年。这一差距相较于此前预估被进一步拉大。",
+          "whyItMatters": "该表态客观反映了在严格的出口管制下，国内半导体先进制程在追赶全球顶尖水平时面临的长期艰巨挑战。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment"
+        },
+        {
+          "id": "2026-12-14-05",
+          "category": "finance",
+          "title": "Meta 遭遇全球大面积故障，旗下 Instagram、Facebook 与 WhatsApp 受到影响",
+          "summary": "社交巨头 Meta 迎来服务中断，导致旗下的 Instagram、Facebook 和 WhatsApp 出现大面积故障。期间用户无法通过 WhatsApp 发送图片，Instagram 个人资料页也频繁刷新失效。",
+          "whyItMatters": "突发的全球性宕机再次暴露出大型互联网基础设施的高度集中化风险，并对相关平台的商业广告运营造成短期冲击。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
+        },
+        {
+          "id": "2026-12-14-06",
+          "category": "finance",
+          "title": "特朗普称美印贸易协议“非常接近”达成，此前莫迪已在加拿大和欧盟取得贸易突破",
+          "summary": "美国当选总统特朗普表示，美印两国之间的贸易协议已经“非常接近”达成。在此之前，印度总理莫迪刚刚在与加拿大和欧盟的贸易谈判中取得成果，这显著增强了印度在对美谈判中的筹码。",
+          "whyItMatters": "地缘政治与双边贸易协议的密集落地，正重塑全球供应链格局并对跨国资本市场预期产生深远影响。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "weekday": "星期日",
       "readMinutes": 3,
