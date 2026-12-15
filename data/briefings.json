@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-15",
+      "weekday": "星期二",
+      "readMinutes": 3,
+      "headline": "英伟达暂停部分对华合规AI芯片出货；三星加速布局HBM4E；苹果开始从休斯顿发货首批美产Mac mini",
+      "items": [
+        {
+          "id": "2026-12-15-01",
+          "category": "ai",
+          "title": "英伟达暂停部分符合美国出口规则的对华AI芯片出货",
+          "summary": "英伟达已悄悄暂停向中国交付几款在美出口管制规定内仍被允许的AI GPU，并取消了原计划的RTX Pro 5500服务器。此举正值外界对该公司在华业务审查日益收紧之际。",
+          "whyItMatters": "该动向表明地缘政治和监管压力正进一步深刻影响全球半导体巨头的供应链策略与中国市场布局。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business"
+        },
+        {
+          "id": "2026-12-15-02",
+          "category": "ai",
+          "title": "英国CMA下令：Meta在WhatsApp屏蔽Instinct后必须允许其他AI智能体接入",
+          "summary": "英国竞争与市场管理局（CMA）裁定，在针对Meta的调查进行期间，Meta必须允许竞争对手的AI智能体接入WhatsApp。此前，Meta曾阻止了Instinct等第三方AI智能体的接入。",
+          "whyItMatters": "监管机构正密切审视科技巨头在生成式AI分发渠道上的垄断行为，以维护市场公平竞争。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+        },
+        {
+          "id": "2026-12-15-03",
+          "category": "hardware",
+          "title": "三星据称将 48GB HBM4E 量产时间提前至 2027 年 3 月",
+          "summary": "三星已向主要合作伙伴透露，计划将48GB HBM4E的量产时间提前约三个月至2027年3月。尽管英伟达据称对Rubin Ultra进行了调整，此举仍将使三星在竞争中再度领先SK海力士。",
+          "whyItMatters": "高带宽内存（HBM）作为AI加速器的关键瓶颈，产能与技术的迭代速度将直接决定各大存储厂商的市场份额。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts"
+        },
+        {
+          "id": "2026-12-15-04",
+          "category": "hardware",
+          "title": "微软在 Windows 11 27H2 中移除延续数十年之久的传统 BIOS 支持",
+          "summary": "微软宣布将在未来的 Windows 版本中彻底移除传统的 BIOS 引导支持，全面转向仅支持 UEFI 模式。此举旨在配合现代硬件和系统，提供更强大的底层启动安全保护。",
+          "whyItMatters": "标志着个人计算生态在彻底告别上世纪80年代遗留架构、迈向纯现代安全启动标准方面迈出了关键一步。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/software/windows/microsoft-removes-1980s-era-legacy-bios-support-in-windows-11-27h2-moving-to-uefi-only-to-support-modern-boot-protections"
+        },
+        {
+          "id": "2026-12-15-05",
+          "category": "finance",
+          "title": "苹果开始从休斯顿工厂发货首批美国本土制造的 Mac mini",
+          "summary": "苹果公司已开始从其位于得克萨斯州休斯顿的工厂向外运送 Mac mini。此前，苹果在今年初将部分电脑的生产线迁回了美国本土。",
+          "whyItMatters": "这是全球消费电子巨头调整供应链、推进核心硬件制造本土化的一个重要里程碑。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html"
+        },
+        {
+          "id": "2026-12-15-06",
+          "category": "finance",
+          "title": "辉瑞发布疲软的 2027 年业绩展望，预计专利到期将带来 50 亿美元冲击",
+          "summary": "辉瑞公司公布了较为温和的2027年财务预测，明确指出由于部分老产品的独占权丧失，明年公司将面临约50亿美元的年度营收缺口。",
+          "whyItMatters": "大型制药巨头正面临密集的“专利悬崖”考验，迫使行业不断通过创新研发或收购并购来寻求增长新动能。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "weekday": "星期一",
       "readMinutes": 3,
