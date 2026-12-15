@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-16",
+      "weekday": "星期三",
+      "readMinutes": 3,
+      "headline": "英伟达推开源决策模型直面竞争；Anthropic智能体数量超员工8倍；美股道指重挫近800点抹平年内涨幅",
+      "items": [
+        {
+          "id": "2026-12-16-01",
+          "category": "ai",
+          "title": "英伟达推出首款开源权重决策模型，直接叫板 Jev",
+          "summary": "英伟达正式发布了其首款开源权重的决策模型，进一步拓展了其在前沿基础模型与自主决策智能体领域的布局。这一动作表明，尽管高层近期面临外界关注与压力，英伟达内部的研发与产品交付节奏依然保持高频推进。",
+          "whyItMatters": "开源决策模型的推出将降低开发者构建高阶复杂智能体的门槛，同时也加剧了其与新兴模型厂商在决策智能领域的正面对决。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+        },
+        {
+          "id": "2026-12-16-02",
+          "category": "ai",
+          "title": "新型网络恶意软件瞄准编程智能体，篡改配置文件实现隐蔽攻击",
+          "summary": "安全研究人员发现了一种专门针对编程 AI 智能体的新型网络攻击手段。该恶意程序通过修改目标主机的配置文件发挥作用，每当开发者启动新的智能体协作会话并读取配置时，恶意逻辑便会被自动触发并执行。",
+          "whyItMatters": "随着自主编码工具在工业界深入普及，AI 智能体的工作流本身已成为供应链安全防护的新盲区与高价值攻击目标。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+        },
+        {
+          "id": "2026-12-16-03",
+          "category": "hardware",
+          "title": "Anthropic 内部智能体数量超员工 8 倍，生成公司 99% 的通讯消息",
+          "summary": "Anthropic 发布的最新用工报告显示，公司 5300 人的员工团队中，已部署了约 43000 个内部自主 AI 智能体。这些智能体不仅在数月内完成了传统需耗费数年的复杂工程项目，还生成了公司内部高达 99% 的日常通讯信息。",
+          "whyItMatters": "这展现了前沿 AI 实验室向‘人机超自动化协作’演进的极限形态，标志着企业组织架构与研发范式正在被彻底重塑。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages"
+        },
+        {
+          "id": "2026-12-16-04",
+          "category": "hardware",
+          "title": "五角大楼禁令将至，美国核武器实验室被曝仍在采购拓竹 3D 打印机",
+          "summary": "福克斯新闻等媒体披露，在五角大楼针对特定中国硬件设备的禁令生效前夕，洛斯阿拉莫斯等美国关键核武器研究机构仍在使用中国品牌拓竹（Bambu Lab）的 3D 打印设备。此前美国国防部在 9 月也曾寻求采购数十台此类设备，引发各界关注。",
+          "whyItMatters": "事件凸显了消费级及工业级高精度硬件供应链的脱钩难题，以及前沿国防设施对高性价比增材制造设备的深度依赖。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/3d-printing/us-nuclear-weapons-lab-is-using-china-made-bambu-lab-3d-printers-ahead-of-pentagon-ban-raises-questions-about-3d-printer-maker-bambu-lab-at-los-alamos-ahead-of-pentagon-ban-dod-also-sought-75-chinese-3d-printers-in-september"
+        },
+        {
+          "id": "2026-12-16-05",
+          "category": "finance",
+          "title": "英伟达领跌引发科技股抛售，道琼斯指数暴跌近 800 点抹平年内涨幅",
+          "summary": "美股周二遭遇剧烈抛售，道琼斯工业平均指数大跌近 800 点，全面抹去 2026 年以来的全部累计涨幅。其中英伟达等核心科技巨头股价大幅下挫，成为拖累大盘全面走低的主要诱因。",
+          "whyItMatters": "市场对 AI 估值溢价与资本开支回报率的疑虑加速发酵，科技龙头的大幅回调正在对美股整体流动性和宏观情绪造成巨大冲击。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+        },
+        {
+          "id": "2026-12-16-06",
+          "category": "finance",
+          "title": "纽约联储主席提示可能进一步加息，明确提及 AI 对通胀与生产率的影响",
+          "summary": "纽约联储主席威廉姆斯表示，尽管通胀整体呈现逐步回落趋势，但美联储可能仍需继续推进加息进程。在解释政策考量时，他明确指出 AI 带来的投资热潮与经济生产率变革正在对宏观中性利率和通胀路径产生深远影响。",
+          "whyItMatters": "美联储高级官员罕见将 AI 的宏观经济效应直接纳入利率决议预期，预示着紧缩货币周期受前沿技术繁荣影响或将进一步拉长。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "weekday": "星期二",
       "readMinutes": 3,
