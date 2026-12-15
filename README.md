@@ -1,35 +1,27 @@
 # 每日专属早报 · Morning Briefing Web
 
-一个零构建依赖、移动端友好的静态早报网页端，部署在 GitHub Pages，并通过 **GitHub Actions + Gemini API** 实现**云端每天早上 08:00 自动更新**（即使电脑关机也会自动抓取、精选并发布）。
+一个零构建依赖、移动端友好的静态早报网页端，同时部署在 **Cloudflare Workers** 与 **GitHub Pages**，并通过 **Cloudflare Cron Trigger → GitHub Actions → Gemini API** 实现**每天早上 07:50 准点全自动更新**（彻底绕开 GitHub 内置 cron 延迟或丢单问题，关电脑也能准时更新）。
 
-在线地址：https://beimoyayaya.github.io/morning-briefing/
+- Cloudflare 访问地址：https://morning-briefing.beimoya8772.workers.dev
+- GitHub Pages 备用地址：https://beimoyayaya.github.io/morning-briefing/
 
-## 功能亮点
-- **三领域分类筛选**：AI 与前沿科技、硬科技/电子与学术前沿、商业与财经
-- **云端全自动每日更新**：每天早上 08:00（UTC+8）由 GitHub Actions 自动拉取 15 个中英文高价值 RSS 源，经 Gemini API 去噪精选 6 条并自动重新部署网站
-- **往期日期切换**：保留最近 60 期归档，右上角支持收藏、已读进度与深浅色主题切换
-- **PWA 支持**：在手机浏览器中选择「添加到主屏幕」，即可像原生 App 一样阅读
+## 架构说明
+1. **准点调度（Cloudflare Workers Cron Trigger）**：每天北京时间 **07:50**（`50 23 * * *`）主触发、**08:20**（`20 0 * * *`）兜底补跑，调用 GitHub `workflow_dispatch` API 并携带 `skip_if_exists=true`。
+2. **新闻抓取与精选（GitHub Actions + Gemini API）**：秒级启动，并行拉取中英文三领域 RSS 源，经 Gemini 去噪精选 6 条并写入 `data/briefings.json`；若当天早报已存在则 0.1 秒跳过，不浪费额度。
+3. **双端自动发布**：提交到 `main` 分支后，GitHub Pages 与 Cloudflare Workers 自动同步重新部署。
 
-## 启用云端每天自动更新（一次性配置，约 2 分钟）
+## 一次性密钥配置
 
-### 第 1 步：获取免费的 Gemini API Key
-1. 打开 [Google AI Studio](https://aistudio.google.com/apikey) 并登录 Google 账号。
-2. 点击 **Create API key**，复制生成的密钥。
+### 1. GitHub 仓库 Secret（生成早报用）
+在 https://github.com/beimoyayaya/morning-briefing/settings/secrets/actions → **Repository secrets** 中配置：
+- `GEMINI_API_KEY`：来自 [Google AI Studio](https://aistudio.google.com/apikey) 的免费 API Key。
 
-### 第 2 步：把 Key 填入 GitHub Secrets
-1. 打开仓库设置：https://github.com/beimoyayaya/morning-briefing/settings/secrets/actions
-2. 点击 **New repository secret**：
-   - **Name**：`GEMINI_API_KEY`
-   - **Secret**：粘贴刚才复制的 API Key
-3. 点击 **Add secret** 保存。
-
-*(可选：如果你以后想改用 DeepSeek 或其他 OpenAI 兼容接口，只需改配 `OPENAI_API_KEY`，并在 Variables 中设置 `OPENAI_BASE_URL` 和 `OPENAI_MODEL` 即可。)*
-
-### 第 3 步：切换 GitHub Pages 来源为 GitHub Actions
-1. 打开：https://github.com/beimoyayaya/morning-briefing/settings/pages
-2. 在 **Build and deployment → Source** 下拉菜单中，将 `Deploy from a branch` 改为 **`GitHub Actions`**。
-
-### 第 4 步：立即手动测试一次
-1. 打开仓库的 **Actions** 标签页：https://github.com/beimoyayaya/morning-briefing/actions
-2. 点击左侧 **Daily Morning Briefing Update & Deploy** → 右侧点击 **Run workflow**。
-3. 等待约 30 秒运行变绿，刷新 https://beimoyayaya.github.io/morning-briefing/ 即可看到自动生成的最新一期早报！此后每天早上 08:00 左右都会全自动更新。
+### 2. Cloudflare Worker Secret（每天准点触发用）
+1. 在 GitHub 生成 Fine-grained Token：https://github.com/settings/personal-access-tokens/new
+   - **Repository access**：选 `Only select repositories` → 选中 `morning-briefing`
+   - **Permissions → Repository permissions → Actions**：设为 **Read and write**
+   - 点击 **Generate token** 并复制。
+2. 在 Cloudflare Dashboard → **Workers & Pages → `morning-briefing` → Settings → Variables and Secrets → Add**：
+   - **Type**：选择 **Secret**
+   - **Variable name**：`GITHUB_DISPATCH_TOKEN`
+   - **Value**：粘贴刚才复制的 GitHub Token，保存部署即可。

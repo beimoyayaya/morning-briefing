@@ -1,0 +1,31 @@
+{
+  "name": "morning-briefing",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-15",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 1
+    }
+  },
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS"
+  },
+  "triggers": {
+    "crons": [
+      "50 23 * * *",
+      "20 0 * * *"
+    ]
+  },
+  "vars": {
+    "GITHUB_OWNER": "beimoyayaya",
+    "GITHUB_REPO": "morning-briefing",
+    "GITHUB_WORKFLOW_FILE": "daily-briefing.yml",
+    "GITHUB_REF": "main"
+  }
+}

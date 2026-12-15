@@ -10,6 +10,15 @@ on:
     # 02:17 UTC == 10:17 Asia/Shanghai (final safety-net catch-up)
     - cron: "17 2 * * *"
   workflow_dispatch:
+    inputs:
+      skip_if_exists:
+        description: "Skip if today's briefing already exists in data/briefings.json"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
   push:
     branches: ["main"]
 
@@ -45,7 +54,7 @@ jobs:
           OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.skip_if_exists }}" = "true" ]; then
             python scripts/update_briefing.py --skip-if-exists
           else
             python scripts/update_briefing.py
