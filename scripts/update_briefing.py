@@ -107,10 +107,11 @@ def fetch_feed(feed: dict[str, str], cutoff: dt.datetime, max_items: int = 10) -
         root = ET.fromstring(content)
     except Exception:
         try:
+            sanitized = re.sub(rb"[\x00-\x08\x0b\x0c\x0e-\x1f]", b"", content)
             sanitized = re.sub(
                 rb"&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)",
                 b"&amp;",
-                content,
+                sanitized,
             )
             root = ET.fromstring(sanitized)
         except Exception as exc:
@@ -240,7 +241,7 @@ def discover_gemini_flash_models(api_key: str) -> list[str]:
         if "generateContent" not in methods:
             continue
         low = name.lower()
-        if "flash" in low and not any(bad in low for bad in ("tts", "image", "audio", "live", "embedding", "1.5", "2.0")):
+        if "flash" in low and not any(bad in low for bad in ("omni", "tts", "image", "audio", "live", "embedding", "1.5", "2.0")):
             discovered.append(name)
     # Prefer newer versions first
     discovered.sort(reverse=True)
@@ -250,7 +251,7 @@ def discover_gemini_flash_models(api_key: str) -> list[str]:
 def call_gemini(prompt: str, api_key: str) -> dict[str, Any]:
     preferred = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash").strip()
     models_to_try: list[str] = []
-    for m in [preferred, "gemini-3.8-flash", "gemini-flash-latest"]:
+    for m in [preferred, "gemini-3.8-flash", "gemini-flash-latest", "gemini-flash-lite-latest"]:
         if m and m not in models_to_try:
             models_to_try.append(m)
 
@@ -289,21 +290,30 @@ def call_gemini(prompt: str, api_key: str) -> dict[str, Any]:
             continue
         tried.add(model)
 
-        # Try with thinking disabled first for fast JSON output; fallback cleanly if 400 rejects thinkingConfig/schema
-        configs: list[dict[str, Any]] = [
-            {
-                "temperature": 0.3,
-                "responseMimeType": "application/json",
-                "responseSchema": response_schema,
-                "maxOutputTokens": 8192,
-                "thinkingConfig": {"thinkingBudget": 0},
-            },
-            {
-                "temperature": 0.3,
-                "responseMimeType": "application/json",
-                "maxOutputTokens": 8192,
-            },
-        ]
+        # Try with thinking disabled first on non-lite models; fallback cleanly if 400 rejects thinkingConfig/schema
+        if "lite" in model.lower():
+            configs: list[dict[str, Any]] = [
+                {
+                    "temperature": 0.3,
+                    "responseMimeType": "application/json",
+                    "maxOutputTokens": 8192,
+                },
+            ]
+        else:
+            configs = [
+                {
+                    "temperature": 0.3,
+                    "responseMimeType": "application/json",
+                    "responseSchema": response_schema,
+                    "maxOutputTokens": 8192,
+                    "thinkingConfig": {"thinkingBudget": 0},
+                },
+                {
+                    "temperature": 0.3,
+                    "responseMimeType": "application/json",
+                    "maxOutputTokens": 8192,
+                },
+            ]
 
         endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         for cfg_idx, gen_config in enumerate(configs):
@@ -341,6 +351,9 @@ def call_gemini(prompt: str, api_key: str) -> dict[str, Any]:
                     last_err = exc
                     if exc.code == 400 and cfg_idx == 0:
                         retry_cfg_next = True
+                        break
+                    if exc.code == 429 and ("quota" in err_body.lower() or "billing" in err_body.lower()):
+                        print(f"[INFO] Model {model} has no available quota, switching immediately...", file=sys.stderr)
                         break
                     if exc.code in (429, 500, 502, 503, 504) and attempt < 3:
                         wait_s = 5 * (2 ** (attempt - 1))
