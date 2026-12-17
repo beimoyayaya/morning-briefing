@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-17",
+      "weekday": "星期四",
+      "readMinutes": 3,
+      "headline": "谷歌发布前沿网安大模型；海光推出新一代AI算力芯片；台积电落实德州百亿美元扩产",
+      "items": [
+        {
+          "id": "2026-12-17-01",
+          "category": "ai",
+          "title": "谷歌推出首个专用前沿网络安全模型 Titanium",
+          "summary": "谷歌正式发布其首款专用前沿网安模型 Titanium。该模型具备极强的代码分析与防御能力，在此前测试中已成功协助研究人员发现了关键基础设施系统中的多项零日漏洞。",
+          "whyItMatters": "标志着前沿大模型深度介入关键基础设施的自动化攻防，网络空间对抗正加速迈入AI自主时代。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+        },
+        {
+          "id": "2026-12-17-02",
+          "category": "ai",
+          "title": "微软与亚马逊签署白宫自愿性 AI 安全协议",
+          "summary": "微软与亚马逊正式加入白宫主导的自愿性人工智能安全协议。该框架要求签约科技巨头设立内部安全专项团队、接受独立第三方安全审计，并在董事会层面建立专门监督机制。",
+          "whyItMatters": "随着监管审查趋紧，头部云巨头试图通过建立统一自律机制来平衡商业扩张与合规风险。",
+          "source": "CNBC Top News",
+          "url": "https://techcrunch.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+        },
+        {
+          "id": "2026-12-17-03",
+          "category": "hardware",
+          "title": "海光信息发布 2900 亿晶体管国产 AI 加速芯片",
+          "summary": "海光信息与中科曙光在北京联合发布新一代 AI 算力平台。其新加速器晶体管数量达 2900 亿，宣称部分性能达到英伟达 GB300 的 70%，但在能效比和低精度计算上英伟达仍保有明显优势。",
+          "whyItMatters": "展示了中国本土芯片在大算力芯片规模化集成上的追赶进展，但在先进制程能耗与微架构效率上依然承压。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations"
+        },
+        {
+          "id": "2026-12-17-04",
+          "category": "hardware",
+          "title": "多伦多市议会高票通过 AI 数据中心一年期建设禁令",
+          "summary": "加拿大最大城市多伦多市议会以 22 票赞成、2 票反对的压倒性结果，通过了为期一年的数据中心建设冻结令。该举措主要出于对居民电费上涨、电网承载力及运营噪音扰民的强烈担忧。",
+          "whyItMatters": "反映出全球大都市对 AI 算力高能耗基础设施的反冲效应正在加剧，区域电力供应链正成为 AI 扩张的硬约束。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium"
+        },
+        {
+          "id": "2026-12-17-05",
+          "category": "finance",
+          "title": "台积电敲定 226 亿美元美国德州扩张投资计划",
+          "summary": "台积电正式确认将投资 226 亿美元用于扩建其位于美国德克萨斯州的先进制程与半导体产能设施。德州州长阿博特对这一投资表示支持，并将其列为该州制造业回流的关键政绩。",
+          "whyItMatters": "进一步强化了美国本土先进半导体供应链建设，也重塑了全球晶圆代工产能的地理分布版图。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html"
+        },
+        {
+          "id": "2026-12-17-06",
+          "category": "finance",
+          "title": "苹果与美光达成 85 亿美元美国本土存储芯片采购协议",
+          "summary": "苹果与美光宣布达成总额约 85 亿美元的长期合作协议。根据约定，美光将从 2028 年开始至 2030 年后，利用其美国本土工厂为苹果全系硬件产品专供本土制造的先进存储芯片。",
+          "whyItMatters": "标志着苹果核心硬件元器件供应链正加速向美国本土制造靠拢，深度对齐地缘合规要求。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal"
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "weekday": "星期三",
       "readMinutes": 3,
