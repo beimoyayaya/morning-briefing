@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-19",
+      "weekday": "星期六",
+      "readMinutes": 3,
+      "headline": "Anthropic市值首破2万亿美元大关；美商务部重拳封杀转运英伟达芯片实体；OpenAI上线实时视频聊天",
+      "items": [
+        {
+          "id": "2026-12-19-01",
+          "category": "ai",
+          "title": "OpenAI为ChatGPT上线实时视频聊天功能",
+          "summary": "OpenAI正式向ChatGPT推出实时视频对话功能，允许用户直接通过手机摄像头向AI展示现实物理环境并进行多模态互动。系统能够实时识别用户画面中的物体并同步给出分析与回答。",
+          "whyItMatters": "标志着消费级AI助手的多模态感知能力从静态图文问答真正迈入连续物理环境理解时代。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+        },
+        {
+          "id": "2026-12-19-02",
+          "category": "ai",
+          "title": "EFF敦促谷歌允许关闭搜索AI，并推出过滤插件",
+          "summary": "数字权利组织电子前沿基金会（EFF）公开呼吁谷歌应为所有用户提供彻底关闭搜索AI摘要的选项。同时，EFF发布了一款免费开源的浏览器扩展，可自动过滤Google和Bing中的AI生成内容。",
+          "whyItMatters": "反映出用户群体对巨头强推AI搜索导致的信息幻觉和排版污染存在反弹，引发对算法选择权的新讨论。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+        },
+        {
+          "id": "2026-12-19-03",
+          "category": "hardware",
+          "title": "任天堂公布神经无损压缩专利，借AI大幅缩减游戏体积",
+          "summary": "任天堂一项名为“基于硬件高效可分离张量变换网络的无损神经压缩”的专利曝光。该技术利用轻量级AI算法在无画质损失的前提下大幅压缩游戏数据，旨在突破卡带物理容量瓶颈并缩短加载时间。",
+          "whyItMatters": "展示了边缘AI在传统主机硬件资源瓶颈下的实用化工程探索，为下一代主机存储方案提供新路径。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/video-games/nintendo/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality-tech-aims-to-skirt-cartridge-storage-and-cut-loading-times"
+        },
+        {
+          "id": "2026-12-19-04",
+          "category": "hardware",
+          "title": "美光第一财季毛利率达86.7%，产能预订至2028年",
+          "summary": "受存储芯片价格飙升推动，美光最新季度营收达636亿美元，毛利率达到惊人的86.7%。美光同时发出行业预警称2027年供应将更加紧张，其高带宽内存等产品产能已完全售罄至2028年上半年。",
+          "whyItMatters": "AI基础设施对尖端存储颗粒的极端饥渴彻底重塑了周期行业供需结构，硬件成本压力将向全产业链传导。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028"
+        },
+        {
+          "id": "2026-12-19-05",
+          "category": "finance",
+          "title": "Anthropic股价大涨12%，市值首次突破2万亿美元大关",
+          "summary": "AI初创巨头Anthropic股价单日暴涨12%，总市值首次冲破2万亿美元关口。尽管该公司11月在纳斯达克IPO后经历初期波动，且管理层多次呼吁平衡安全与速度，华尔街资本依然全力押注其商业化营收爆发力。",
+          "whyItMatters": "巩固了独立AI基础模型厂商在美股的核心龙头地位，也标志着二级市场对万亿级生成式AI赛道的估值共识确立。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+        },
+        {
+          "id": "2026-12-19-06",
+          "category": "finance",
+          "title": "美商务部将印尼Megaspeed等数十家涉英伟达芯片转运实体列入黑名单",
+          "summary": "在参议院就出口管制执行不力举行听证会后，美国商务部迅速将包括Megaspeed Indonesia在内的数十家海外实体列入出口管制实体清单，严打绕道第三国违规采购与走私英伟达高端AI芯片的行为。",
+          "whyItMatters": "美方对先进算力外流的围堵进一步延展至东南亚转运枢纽，全球算力供应链和合规门槛将面临新一轮收紧。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "weekday": "星期五",
       "readMinutes": 3,
