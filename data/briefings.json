@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-20",
+      "weekday": "星期日",
+      "readMinutes": 3,
+      "headline": "FAA内部人士称AI工具致空管员混乱；内存短缺导致部分新游戏PC使用二手内存；标普500有望创下史无前例的市场韧性纪录",
+      "items": [
+        {
+          "id": "2026-12-20-01",
+          "category": "ai",
+          "title": "FAA内部吹哨人称：AI工具仓促上线令空中交通管制员深感困惑与沮丧",
+          "summary": "美国联邦航空管理局（FAA）的一名空管员透露，由于仓促整合了一款名为SMART的AI系统，导致一线工作人员在应对时感到困惑和受挫。该事件再次引发了外界对关键基础设施盲目推进AI自动化的安全性质疑。",
+          "whyItMatters": "高风险安全领域对AI技术的落地需要极高的谨慎，该事件为狂热的AI基础建设敲响了警钟。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+        },
+        {
+          "id": "2026-12-20-02",
+          "category": "ai",
+          "title": "谷歌发布2026年回顾：全面迈向智能体（Agentic）时代的研究突破",
+          "summary": "谷歌近日回顾了其在2026年取得的重大前沿研究进展，重点展示了面向智能体时代的各项突破。相关成果涵盖机器人技术、多模态理解以及Gemini Neon和Gemma 4等新一代模型矩阵。",
+          "whyItMatters": "折射出科技巨头从单纯的大模型对话能力转向具备自主执行任务能力的智能体（Agent）的战略转型。",
+          "source": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+        },
+        {
+          "id": "2026-12-20-03",
+          "category": "hardware",
+          "title": "内存短缺引发供应链异动，部分全新游戏PC开始装配二手内存",
+          "summary": "受严重的内存持续短缺与价格暴涨影响，市面上已经出现新变化。分析师预测入门级PC市场可能面临剧变，部分厂商（如日本零售商）开始将单条翻新16GB DDR4内存与锐龙芯片进行打包出售。",
+          "whyItMatters": "硬件供应链的严峻压力正在向下游整机市场传导，可能对消费电子的复苏步伐造成扰动。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112"
+        },
+        {
+          "id": "2026-12-20-04",
+          "category": "hardware",
+          "title": "英伟达推出新合规规则：强制AI云服务商追踪真实算力租用方",
+          "summary": "为了防范相关合规风险以及对中国实体进行远程算力访问的限制，英伟达向AI云服务商引入了额外的合规追踪要求。此举旨在精细化管理高端AI加速卡的租赁流向，但同时也带来了潜在的出货延迟担忧。",
+          "whyItMatters": "进一步收紧了全球高性能AI芯片的云端算力防扩散监管，对跨国AI算力租赁生态产生深远影响。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays"
+        },
+        {
+          "id": "2026-12-20-05",
+          "category": "finance",
+          "title": "标普500指数展现超强韧性，正酝酿史无前例的市场表现记录",
+          "summary": "在经历了一波强劲的三日反弹收盘后，华尔街分析师指出标普500指数在即将过去的年份中表现出异常的稳定与韧性。市场在宏观波动中展现出的抗压能力，正创造前所未有的历史走势特征。",
+          "whyItMatters": "反映出当前宏观与微观资金面在复杂经济预期下的独特平衡，为明年资产配置提供重要风向标。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html"
+        },
+        {
+          "id": "2026-12-20-06",
+          "category": "finance",
+          "title": "美光1000亿美元AI芯片大单落地，助力美国铁锈带迎来转型重塑",
+          "summary": "经过数十年的衰退，美国纽约州的传统铁锈带正因美光高达千亿美元的AI芯片产能建设计划而迎来转机。该投资项目将重塑当地的经济结构，使其成为全美下一代半导体制造的核心枢纽之一。",
+          "whyItMatters": "体现了美国半导体本土制造回流与AI基础设施建设在地方经济层面的深度融合与巨额资本开支。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "weekday": "星期六",
       "readMinutes": 3,
