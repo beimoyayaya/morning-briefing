@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-22",
+      "weekday": "星期二",
+      "readMinutes": 3,
+      "headline": "美众院通过芯片出口管制新法案；Anthropic发布支持3D的新模型；中国存储芯片发力全球竞争",
+      "items": [
+        {
+          "id": "2026-12-22-01",
+          "category": "ai",
+          "title": "Anthropic发布新版Sonnet与Opus模型，重点强化3D空间理解能力",
+          "summary": "Anthropic正式发布了旗下主力模型Sonnet和Opus的最新版本，显著增强了针对3D空间数据与场景的理解和处理能力。官方表示，升级后的两款模型将维持原有定价策略不变，持续为开发者和企业用户提供高性价比服务。",
+          "whyItMatters": "大模型竞争正在从纯文本与二维多模态向具身智能与3D空间计算延伸，维持原价策略将进一步加剧与OpenAI的生态争夺。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+        },
+        {
+          "id": "2026-12-22-02",
+          "category": "ai",
+          "title": "针对企业安全痛点，OpenAI面向网络安全专家放宽模型访问限制",
+          "summary": "在面临企业客户关于安全防御工具限制过严的反馈后，OpenAI宣布放宽相关模型的限制策略，并推出了一款专用于网络安全的全新模型。该模型旨在帮助防御人员更迅速地定位漏洞并给系统打上安全补丁。",
+          "whyItMatters": "AI网络攻防已进入白热化阶段，放宽防御端工具限制有助于扭转安全团队在自动化攻击面前的被动局面。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+        },
+        {
+          "id": "2026-12-22-03",
+          "category": "hardware",
+          "title": "中国存储芯片加速技术突破，有望于2027年全面参与全球竞争",
+          "summary": "据IEEE Spectrum分析，随着小米等终端厂商在其高端折叠屏手机中规模化采用国产先进存储芯片，中国存储芯片产业链正加速成熟。分析认为，中国存储厂商在制程与产能上的持续推进，将在2027年对全球存储市场格局发起全面冲击。",
+          "whyItMatters": "在地缘博弈与全球半导体供应链重组的背景下，中国本土先进存储芯片的突破将对美光、三星等传统巨头的市场份额构成实质性挑战。",
+          "source": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/chinese-memory-industry"
+        },
+        {
+          "id": "2026-12-22-04",
+          "category": "hardware",
+          "title": "医疗电子前沿：完全植入式人工耳蜗研发加速，推动设备全面隐形化",
+          "summary": "多家神经工程与医疗硬件企业正在全力竞逐完全植入式人工耳蜗技术，致力于彻底消除传统耳蜗外挂的处理模块。该方案通过皮下集成微型传感器和长效无线充电系统，大幅改善患者的舒适度与心理接受度。",
+          "whyItMatters": "微机电系统与微能源传输技术的进步，正在推动神经植入医疗硬件向无感化与高度集成化方向跨越式发展。",
+          "source": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device"
+        },
+        {
+          "id": "2026-12-22-05",
+          "category": "finance",
+          "title": "美国众议院通过芯片出口管制法案，已正式递交总统签署",
+          "summary": "受英伟达相关供应链审查风波影响，美国众议院正式表决通过了AI芯片出口管制强化法案，目前该法案已提交白宫等待特朗普签署。该法案进一步收紧了对先进AI处理器的出口审批与走私监测机制。",
+          "whyItMatters": "该法案正式签署后将把临时监管升级为法定限制，进一步压缩跨国算力出口空间并加剧中美科技脱钩态势。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        },
+        {
+          "id": "2026-12-22-06",
+          "category": "finance",
+          "title": "中国国债收益率创历史新低，市场引发对长期增长停滞的关注",
+          "summary": "由于居民储蓄意愿强烈而企业融资需求偏弱，过剩的流动性正加速涌入中国政府债券市场，推动多期限国债收益率降至历史低点。部分市场机构开始探讨并防范可能出现的低增长与低通胀并存环境。",
+          "whyItMatters": "超低收益率倒逼宏观政策在流动性投放与财政刺激之间权衡，也对未来资本市场的资产配置逻辑产生深远影响。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "weekday": "星期一",
       "readMinutes": 3,
