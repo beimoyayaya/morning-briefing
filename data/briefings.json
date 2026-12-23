@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-23",
+      "weekday": "星期三",
+      "readMinutes": 3,
+      "headline": "科技与财经要闻：Cognition 将 Devin 引入移动端；硬件层面爆出重大显卡偷盗案；SpaceX 首次实现星舰全系统回收",
+      "items": [
+        {
+          "id": "2026-12-23-01",
+          "category": "ai",
+          "title": "Cognition 将 AI 编程助手 Devin 正式引入 iPhone 和 iPad",
+          "summary": "开发者现在可以随时随地通过苹果移动设备委派编程任务、审查合并请求，而无需被固定在电脑前。这一更新大幅拓展了 AI 编程工具的应用场景，提升了远程协作开发效率。",
+          "whyItMatters": "AI 开发工具正加速向移动端渗透，标志着移动端软件工程迈入全新阶段。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+        },
+        {
+          "id": "2026-12-23-02",
+          "category": "ai",
+          "title": "微软 CEO 批评各大 AI 实验室：制造了网络安全危机却又从中获利",
+          "summary": "萨提亚·纳德拉在个人博客撰文，公开指责 AI 实验室在推动模型发展时忽视安全性，反而利用自身引发的危机来高价出售安全解决方案。此番言论直指当前大模型行业在安全治理上的商业痛点。",
+          "whyItMatters": "科技巨头之间的口水战折现出 AI 时代安全责任归属的深层矛盾。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+        },
+        {
+          "id": "2026-12-23-03",
+          "category": "hardware",
+          "title": "美执法部门破获 800 万美元电脑硬件盗窃团伙，15 名嫌疑人被起诉",
+          "summary": "联邦检察官成功破获一个流窜于加州和芝加哥仓库及货车的特大盗窃团伙，查获并追回价值数百万美元的 GPU 等关键电脑组件。该团伙此前还企图实施多起针对高价值硬件的大规模劫掠。",
+          "whyItMatters": "在全球高性能硬件供应链紧张的背景下，高价值组件的安全存储与物流正面临严峻挑战。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed"
+        },
+        {
+          "id": "2026-12-23-04",
+          "category": "hardware",
+          "title": "Linux 7.5 内核更新通过修复长期 Bug，使廉价 USB 闪存盘写入速度提升高达 3 倍",
+          "summary": "一名系统管理员借助 AI 助手成功修复了困扰 Linux 多年的 FAT32 驱动 Bug。合并后的补丁让使用低端 USB 3.0 闪存盘时的写入性能实现了成倍增长。",
+          "whyItMatters": "展示了 AI 辅助开源底层代码维护和解决多年顽疾的巨大潜力。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant"
+        },
+        {
+          "id": "2026-12-23-05",
+          "category": "finance",
+          "title": "SpaceX 在最新测试飞行中首次实现星舰助推器与飞船的双向回收",
+          "summary": "SpaceX 成功在测试飞行中用机械臂捕获了星舰的上层飞船，此前该团队已经实现了对助推器的成功回收。这次里程碑式的进展显著加快了完全可复用运载火箭的商用化步伐。",
+          "whyItMatters": "可复用技术的进一步成熟将极大地降低深空探索与商业航天的发射成本。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+        },
+        {
+          "id": "2026-12-23-06",
+          "category": "finance",
+          "title": "特朗普对是否签署对华 AI 芯片出口管制法案表态：将会视情况而定",
+          "summary": "在被问及是否会签署旨在收紧先进 AI 芯片对华出口的国会跨党派法案时，特朗普回应称“我们会拭目以待”。该法案的最终落地与否牵动着全球半导体产业链与巨头企业的神经。",
+          "whyItMatters": "地缘政治博弈对高科技供应链及芯片巨头估值的影响依然存在巨大不确定性。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "weekday": "星期二",
       "readMinutes": 3,
