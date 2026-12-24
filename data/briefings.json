@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-24",
+      "weekday": "星期四",
+      "readMinutes": 3,
+      "headline": "OpenAI 呼吁加强 AI 安全监管；SK 海力士计划斥资百亿发力半导体；Nvidia App 暴露出奇特写入 Bug",
+      "items": [
+        {
+          "id": "2026-12-24-01",
+          "category": "ai",
+          "title": "Sam Altman 提议成立新的联邦机构，呼吁由政府层级主导 AI 安全监管",
+          "summary": "OpenAI 负责人 Sam Altman 在社交平台发文称，当前 AI 模型在某些重要维度的表现已经超越人类，因此 AI 安全问题亟需联邦政府层面的持续关注与深度干预。他正式提议建立一个全新的联邦机构，以专门应对前沿技术带来的潜在风险。",
+          "whyItMatters": "头部大厂掌门人公开呼吁设立专项联邦监管机构，标志着行业正从单纯的技术竞争转向呼吁制度化合规与安全统筹。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        },
+        {
+          "id": "2026-12-24-02",
+          "category": "ai",
+          "title": "Cloudflare 称 12 月 AI 黑客攻击响应激增 3000%，安全威胁加速升级",
+          "summary": "随着自动化攻击手段的普及，Cloudflare 报告显示，今年 12 月其处理的网络攻击响应电话暴增 3000%。攻击者（包括部分国家级黑客团伙）正广泛借助 AI 驱动的黑客工具，以极高效率加速攻击战役并挖掘漏洞。",
+          "whyItMatters": "AI 正在双向重塑网络攻防态势，攻击门槛的大幅降低正对全球企业和基础设施安全构成前所未有的严峻挑战。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+        },
+        {
+          "id": "2026-12-24-03",
+          "category": "hardware",
+          "title": "英伟达 App 被曝单张截图触发 3 万次反复写入，数周内产生近 7TB 冗余数据",
+          "summary": "GeForce 论坛用户反馈称，Nvidia App 在每次启动或单次截图后，会重新扫描整个捕获库，导致一个 5.3MB 的文件被反复重写约 3 万次。有 Windows 监控日志显示，这种异常行为在七周内累积产生了近 7TB 的覆写日志量。",
+          "whyItMatters": "这引发了用户对固态硬盘（SSD）寿命不必要磨损的担忧，亟待英伟达尽快通过驱动更新修复该软件缺陷。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks"
+        },
+        {
+          "id": "2026-12-24-04",
+          "category": "hardware",
+          "title": "内蒙古 34 吉瓦 AI 数据中心建设受阻，电网瓶颈开始拖慢落地步伐",
+          "summary": "尽管签署了总计高达 34 吉瓦的庞大建设协议，但由于变电站等配套电力基础设施的滞后，内蒙古超大规模 AI 数据中心的推进速度近期明显放缓。业内指出，当地虽然整体电力充沛，但电网输配瓶颈已成为掣肘算力基建的核心痛点。",
+          "whyItMatters": "反映出全球大模型浪潮下，电力网络和配套输变电设施的建设速度正在成为制约 AI 算力规模扩张的硬约束。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity"
+        },
+        {
+          "id": "2026-12-24-05",
+          "category": "finance",
+          "title": "SK 海力士宣布将于 2027 年通过管理基金投资 100 亿美元发力 AI 与半导体",
+          "summary": "存储巨头 SK 海力士官方宣布，计划在 2027 年通过专门的管理基金投资 100 亿美元，用于拓展其核心存储芯片业务之外的更广泛 AI 与半导体产业机遇。此举旨在进一步强化其在全球半导体产业链中的生态布局。",
+          "whyItMatters": "千亿级资本加码有助于巩固其在下一代半导体及人工智能硬件赛道的战略话语权。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html"
+        },
+        {
+          "id": "2026-12-24-06",
+          "category": "finance",
+          "title": "Altimeter 创始人 Brad Gerstner：因估值“便宜得无法忽视”已恢复增持英伟达",
+          "summary": "Altimeter 投资人 Brad Gerstner 近期表示，在今年 5 月选择降低对 AI 基建敞口后，由于近期相关股票出现陡峭抛售，英伟达和 CoreWeave 的估值已经跌至“便宜得无法忽视”的区间，促使他重新开始买入。",
+          "whyItMatters": "华尔街头部机构对核心算力标的态度的摇摆与回补，折射出市场在波动中对 AI 长期现金流潜力的重新评估。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "weekday": "星期三",
       "readMinutes": 3,
