@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-25",
+      "weekday": "星期五",
+      "readMinutes": 3,
+      "headline": "AI 代理规模化重塑科技格局，硬件与存储市场供应链面临深度调整",
+      "items": [
+        {
+          "id": "2026-12-25-01",
+          "category": "ai",
+          "title": "Anthropic 内部全面迈入 AI 代理时代：成千上万个智能体主导运营",
+          "summary": "据员工透露，作为首家上市的 AI 公司，Anthropic 目前由数万个 AI 代理运营，人类员工则在努力追赶其节奏。这种高度自动化的组织形态标志着企业级 AI 应用进入了全新阶段。",
+          "whyItMatters": "展示了头部 AI 企业内部全自动化运营的极限压力测试，预示着未来组织架构的颠覆性变革。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/24/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+        },
+        {
+          "id": "2026-12-25-02",
+          "category": "ai",
+          "title": "Palo Alto Networks 将收购 Terra Security 以应对日益严峻的 AI 安全威胁",
+          "summary": "网络安全巨头 Palo Alto Networks 宣布收购 Terra Security。此举旨在帮助企业在遭受基于 AI 的自动化攻击之前，快速定位并修补安全漏洞。",
+          "whyItMatters": "面对 AI 黑客攻击的激增，网络安全行业的整合与防御技术迭代正在加速。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+        },
+        {
+          "id": "2026-12-25-03",
+          "category": "hardware",
+          "title": "AI 产业需求长远化：科技巨头寻求长达 7 年的长期内存芯片供应协议",
+          "summary": "最新报道显示，多家 AI 科技公司正寻求长达 7 年的长期内存供应协议，或要求将现有 5 年期合同延长 2 年。与此同时，来自移动和汽车行业的客户也在锁定多年期供应合同以保障产能。",
+          "whyItMatters": "反映出上游关键半导体产能争夺战已从短期现货转向超长期的战略绑定。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips"
+        },
+        {
+          "id": "2026-12-25-04",
+          "category": "hardware",
+          "title": "微软拟在 Windows 11 中引入原生 NVMe 驱动，显著提升 SSD 性能并降低 CPU 占用",
+          "summary": "微软计划为 Windows 11 引入原生 NVMe 驱动程序。此前在 Windows Server 上的测试表明，该技术可将 CPU 占用率降低最多 47%，并将随机读取性能提升最高 78%。",
+          "whyItMatters": "系统底层的存储I/O优化将大幅释放现代硬件潜能，改善用户的整体计算体验。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+        },
+        {
+          "id": "2026-12-25-05",
+          "category": "finance",
+          "title": "早期投资人 Rick Heitzmann：武器化 AI 使网络安全成为 2027 年首选投资赛道",
+          "summary": "FirstMark Capital 创始人兼合伙人 Rick Heitzmann 表示，由于 AI 驱动的网络攻击呈爆发式增长，他正在积极重仓网络安全领域的投资组合，将其视作明年的核心布局。",
+          "whyItMatters": "资本风向正迅速向能够抵御新型 AI 威胁的安全基础设施倾斜。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
+        },
+        {
+          "id": "2026-12-25-06",
+          "category": "finance",
+          "title": "铜市面临 3320 亿美元投资缺口：长期供应短缺隐忧与价格下跌并存",
+          "summary": "尽管铜价在 12 月中旬跌至一年低点，但行业报告指出，为弥补截至 2050 年的预计供应缺口，全球仍需高达 3320 亿美元的新矿山投资。",
+          "whyItMatters": "绿色能源与前沿科技对关键金属的长期需求，与当前资本开支不足形成鲜明反差。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "weekday": "星期四",
       "readMinutes": 3,
