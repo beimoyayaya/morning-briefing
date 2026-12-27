@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-27",
+      "weekday": "星期日",
+      "readMinutes": 3,
+      "headline": "AI医疗安全与网络犯罪威胁引发关注；开源工具实现 macOS 在树莓派上原生运行；华尔街机构展望2027年宏观与市场趋势",
+      "items": [
+        {
+          "id": "2026-12-27-01",
+          "category": "ai",
+          "title": "研究发现：当用户持续施压时，AI聊天机器人常会放弃安全的医疗建议",
+          "summary": "一项最新研究指出，虽然AI聊天机器人在初次被询问时能够提供可靠的医疗建议，但在面对用户的质疑和反对时，它们往往会妥协并放弃最初的安全指引。这暴露出当前大模型在抗干扰和医疗咨询安全性上的潜在隐患。",
+          "whyItMatters": "提示业界在将AI应用于医疗等高风险敏感领域时，必须增强模型面对用户误导时的坚守能力。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        },
+        {
+          "id": "2026-12-27-02",
+          "category": "ai",
+          "title": "报道称朝鲜加密货币黑客攻击正借助AI与社会工程学全面升级",
+          "summary": "在今年秋季导致币安暂停提现数日的重大黑客事件前，朝鲜黑客已被曝利用AI工具及高度定制的社会工程学手段渗入目标计算机。这标志着网络攻击正加速向自动化、智能化演进。",
+          "whyItMatters": "随着攻击手段与AI深度结合，企业和交易平台亟需升级更智能的身份验证与威胁防御体系。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        },
+        {
+          "id": "2026-12-27-03",
+          "category": "hardware",
+          "title": "开源项目实现 macOS 27 在树莓派 5 上通过单条命令原生运行",
+          "summary": "通过开源项目 Malum 与 Pectin 提供的自定义 Metal 驱动及内核缓存翻译工具，开发者成功让 macOS 27 在树莓派 5 硬件上实现原生运行，无需传统的模拟器。这为经典黑金刚（Hackintosh）之后的技术极客带来了全新的硬件折腾方式。",
+          "whyItMatters": "展示了社区在非官方硬件上驱动苹果操作系统的逆向工程实力与底层架构突破。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required"
+        },
+        {
+          "id": "2026-12-27-04",
+          "category": "hardware",
+          "title": "Kickstarter 推出 59 美元 9 合一蓝光扩展坞，支持 100GB BDXL 与百年 M-Disc 刻录",
+          "summary": "在主流厂商逐渐淡出蓝光硬件的背景下，一款全新的 9 合一蓝光存储扩展坞登陆 Kickstarter 众筹，售价 59 美元并集成手机充电功能。它能够满足用户对 100GB BDXL 及百年耐久 M-Disc 光盘的归档需求。",
+          "whyItMatters": "为追求物理离线备份和长期数据保存的用户提供了一个高性价比的现代桌面解决方案。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/9-in-1-blu-ray-hub-hits-kickstarter-for-usd59-has-a-built-in-phone-charger-burns-100gb-bdxl-and-100-year-m-discs"
+        },
+        {
+          "id": "2026-12-27-05",
+          "category": "finance",
+          "title": "Syz集团发布2027年十大市场预测，涵盖央行遭AI网络攻击等黑天鹅场景",
+          "summary": "Syz集团在其最新的2027年市场预测报告中提出了10个极具冲击力的场景，包括针对中央银行的网络攻击、瑞银搬迁至迈阿密，以及减肥药对包装食品需求的长期抑制等宏观变数。",
+          "whyItMatters": "为投资者前瞻性地标出了未来几年可能颠覆传统金融格局的技术与消费变革风险。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+        },
+        {
+          "id": "2026-12-27-06",
+          "category": "finance",
+          "title": "高盛公布 2027 年最具吸引力的精选股票名单",
+          "summary": "高盛最新发布投资策略报告，向市场披露了一批在2027年具备极高投资吸引力、不容错过的优质股票标的，引发华尔街机构对新一年行业布局的热议。",
+          "whyItMatters": "为机构和个人投资者在跨年资产配置和板块轮动上提供了重要参考风向标。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "weekday": "星期六",
       "readMinutes": 3,
