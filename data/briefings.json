@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-28",
+      "weekday": "星期一",
+      "readMinutes": 3,
+      "headline": "谷歌为 Gemini 增设密码学防护栏；日本2026年度热词直指AI失业潮；特朗普称将让芯片出口管制法案在不签字情况下自动生效",
+      "items": [
+        {
+          "id": "2026-12-28-01",
+          "category": "ai",
+          "title": "谷歌为 Gemini 增设安全防护栏，防止其削弱密码学安全性",
+          "summary": "为了平衡安全性与模型能力，谷歌宣布正在为 Gemini 引入新的安全防护机制。此举旨在防止人工智能在面对特定查询时输出可能削弱加密安全性的建议或代码。",
+          "whyItMatters": "随着大模型在代码生成领域的深入应用，防范其被滥用或无意间削弱系统底层安全性已成为AI治理的关键环节。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        },
+        {
+          "id": "2026-12-28-02",
+          "category": "ai",
+          "title": "日本 2026 年度热词出炉：新造俚语专门形容因 AI 冲击失业的人群",
+          "summary": "日本最大词典出版商三省堂公布了 2026 年度的候选热词，其中形容“因人工智能普及而失去工作的人”的俚语高居榜首。这反映出前沿科技对传统就业市场的实质性冲击已引发全社会关注。",
+          "whyItMatters": "年度热词的演变生动记录了AI技术大潮下，普通劳动者所面临的职业焦虑与社会结构转型。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027"
+        },
+        {
+          "id": "2026-12-28-03",
+          "category": "hardware",
+          "title": "网络延迟新玩法：极简网页利用光速与网络延迟粗略估算用户地理位置",
+          "summary": "开发者 Gage Berghoff 推出了名为“Roughly Here”的网页项目。该工具无需 GPS 或 IP 地址，仅通过浏览器与公共服务器之间的网络延迟以及光纤中的光速，即可计算出用户的近似地理位置。",
+          "whyItMatters": "该项目展示了通过网络底层物理特性进行定位的新奇思路，对隐私保护和 VPN 性能测试具有一定的参考价值。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing"
+        },
+        {
+          "id": "2026-12-28-04",
+          "category": "hardware",
+          "title": "豪华游艇面临网络安全激增威胁，黑客入侵监控摄像头勒索船主",
+          "summary": "随着超级富豪的豪华游艇数字化程度不断加深，船只遭遇网络攻击的事件正在激增。黑客不仅尝试攻击导航和船载系统，甚至入侵船上闭路电视（CCTV）并以此进行勒索。",
+          "whyItMatters": "物联网与智能化设备的高速普及，正将传统物理安全边界延伸至高净值人群的私密生活与航行安全中。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous"
+        },
+        {
+          "id": "2026-12-28-05",
+          "category": "finance",
+          "title": "特朗普表态将对芯片出口管制法案采取不签字让其自动生效的处理方式",
+          "summary": "美国当选总统特朗普表示，对于国会通过的旨在收紧对华先进芯片和半导体制造设备出口管制的法案，他既不签署也不否决，而是选择让其在法定期限过后自动成为法律。",
+          "whyItMatters": "这一立法动态与地缘政治博弈将对全球半导体产业链格局及中美科技贸易走向产生深远影响。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        },
+        {
+          "id": "2026-12-28-06",
+          "category": "finance",
+          "title": "中国“换脸/同款”汽车强力进军海外，迫使西方车企腹背受敌",
+          "summary": "以比亚迪、奇瑞等为代表的中国车企凭借极具竞争力的设计和新能源产品矩阵加速开拓英国及欧洲市场。例如奇瑞旗下车型正领跑英国新车榜，部分设计争议也引发了西方传统车企的强烈反应。",
+          "whyItMatters": "中国新能源车企的强势出海正在重塑全球汽车工业的竞争版图，逼迫老牌西方车企在双重战线上展开防御。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "weekday": "星期日",
       "readMinutes": 3,
