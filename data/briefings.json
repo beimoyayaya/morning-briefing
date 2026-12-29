@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-29",
+      "weekday": "星期二",
+      "readMinutes": 3,
+      "headline": "美国国防部将长鑫存储移出禁令清单；类脑计算拟于2027年走向消费市场；标普500期指平盘走势拉开2026年终交易帷幕",
+      "items": [
+        {
+          "id": "2026-12-29-01",
+          "category": "ai",
+          "title": "OpenAI探索Perplexity测试游戏用于精准衡量前沿模型能力上限",
+          "summary": "OpenAI研究人员正在评估通过类似Perplexity的猜字游戏来设定和测评前沿AI模型的能力边界。由于盲点依然存在，研究人员正探索如何在不过度限制技术发展的前提下实现对模型安全与研究速度的科学调控。",
+          "whyItMatters": "该研究为前沿AI模型的基准测试与安全护栏设定提供了全新思路，直接影响下一代大模型能力的量化标准。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        },
+        {
+          "id": "2026-12-29-02",
+          "category": "ai",
+          "title": "随着AI基础设施成熟 2027年软件漏洞修复需求或将迎来爆发",
+          "summary": "最新的行业趋势分析显示，AI虽然尚未引发大规模自动化替代裁员潮，但已大幅改变软件开发生态。由于AI辅助编写的代码可能引入隐藏缺陷，市场对初级程序员的需求受到挤压，同时对安全漏洞修补人才的需求正显著上升。",
+          "whyItMatters": "这揭示了AI开发工具普及后的副作用，预示着网络安全与代码审计将成为企业技术团队未来的重中之重。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        },
+        {
+          "id": "2026-12-29-03",
+          "category": "hardware",
+          "title": "美国国防部将中国存储芯片巨头长鑫存储移出禁令清单",
+          "summary": "美国国防部发布最新公告，将中国主要DRAM芯片制造商长鑫存储（CXMT）从所谓“涉军企业清单”中正式移除。此举旨在确保更多通用DRAM芯片能够顺畅供应给美国联邦政府承包商及相关供应链。",
+          "whyItMatters": "该政策调整有助于缓解全球基础半导体供应链压力，对成熟制程及存储芯片的跨国交易产生积极作用。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/dram/us-removes-ban-from-chinas-premiere-memory-chip-maker-to-allow-more-dram-to-flow-to-federal-contractors-cxmt-removed-from-list-of-barred-chinese-military-companies"
+        },
+        {
+          "id": "2026-12-29-04",
+          "category": "hardware",
+          "title": "凭借低功耗与高效率 类脑神经形态计算预计将于2027年进入消费市场",
+          "summary": "基于人脑神经元架构与高效能低功耗特性的类脑计算（Neuromorphic Computing）即将走出实验室。IEEE报道指出，首批面向普通消费者的神经形态计算终端与硬件设备有望在2027年实现商用部署。",
+          "whyItMatters": "类脑芯片有望在边缘计算和端侧AI设备上突破传统冯·诺伊曼瓶颈，显著降低能耗并提升推理效率。",
+          "source": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/neuromorphic-gadgets"
+        },
+        {
+          "id": "2026-12-29-05",
+          "category": "finance",
+          "title": "美股大盘开局不利 标普500指数期货在年终清淡交易中维持平盘",
+          "summary": "美股三大股指在2026年最后一个交易周首日集体收跌。随后开盘的标普500指数期货走势平稳，受假日季节因素影响，市场整体成交量有所萎缩，投资者正密切关注年末行情走势。",
+          "whyItMatters": "市场在年末阶段表现出谨慎观望态度，反映出宏观经济数据公布前资金对获利了结与调仓的选择。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html"
+        },
+        {
+          "id": "2026-12-29-06",
+          "category": "finance",
+          "title": "美成屋销售放缓但房价居高不下 诸多反常因素压制市场流动性",
+          "summary": "尽管当前美国房屋销量下滑、房贷申请需求减弱且抵押贷款利率维持高位，但住宅成交均价依然持续走高。分析显示，二手房库存极度匮乏以及业主“锁房贷效应”是推高房价的关键主因。",
+          "whyItMatters": "供需扭曲导致的住房市场陷入高价低流动态势，对消费意愿与宏观通胀路径带来持续挑战。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "weekday": "星期一",
       "readMinutes": 3,
