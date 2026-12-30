@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-30",
+      "weekday": "星期三",
+      "readMinutes": 3,
+      "headline": "摩尔线程发布S180高端显卡对标RTX 5080；谷歌披露Gemini模型源码遭黑客窃取；美众议院民主党人将传唤多位AI巨头CEO出席2月听证会",
+      "items": [
+        {
+          "id": "2026-12-30-01",
+          "category": "ai",
+          "title": "Meta 内部对其 AI 前景的真实态度与公开宣传存在差距",
+          "summary": "尽管对外持续向外界描绘充满前景的 AI 发展蓝图，但据报道，Meta 内部高级管理人员在私下交流中对 AI 的实际进展和商业回报表达了截然不同的看法。这凸显出当前科技巨头在应对高昂 AI 投入时的内部焦虑。",
+          "whyItMatters": "反映了当前科技巨头在狂热 AI 军备竞赛背后，对真实财务回报与落地周期的审慎与担忧。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        },
+        {
+          "id": "2026-12-30-02",
+          "category": "ai",
+          "title": "美众议院民主党人计划于 2 月传唤马斯克、奥特曼等 AI 巨头负责人出席听证会",
+          "summary": "美国众议院能源和商务委员会即将迎来的新任民主党主席弗兰克·帕洛内宣布，已正式向马斯克、阿莫代伊、奥特曼以及扎克伯格等多位前沿 AI 公司的掌舵人发出通知，要求他们在 2 月出席国会听证会。此次听证预计将聚焦大模型技术监管、安全标准及行业垄断等核心议题。",
+          "whyItMatters": "标志着美国国会对大模型商业垄断与安全合规的监管正在从“口头质询”转向强硬的实质性立法审视。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+        },
+        {
+          "id": "2026-12-30-03",
+          "category": "hardware",
+          "title": "摩尔线程发布全新 S180 高端显卡，宣称具备 RTX 5080 级别性能与 96GB 显存",
+          "summary": "国产 GPU 与 AI 加速器企业摩尔线程在其本周举行的 MUSA 开发者大会上，正式推出了全新高端显卡 S180。该产品主打游戏与本地 AI 双栖应用，提供高达 96GB 的大容量显存，并宣称具备比肩 RTX 5080 的强劲性能。",
+          "whyItMatters": "国产高性能 GPU 在大容量显存与游戏、本地 AI 双栖场景上持续迈出关键一步，进一步丰富了本土算力生态。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+        },
+        {
+          "id": "2026-12-30-04",
+          "category": "hardware",
+          "title": "韩国 PC 硬件价格飙升引发职场盗窃潮，工厂显卡、内存与 SSD 频频失窃",
+          "summary": "由于近期 PC 硬件价格持续走高，韩国国内针对二手硬件及工厂生产线组件的盗窃犯罪呈现激增态势。多起案件显示，SK 海力士的内存、电池厂的 SSD 以及仓库中的 GPU 成为小偷频繁下手的目标。",
+          "whyItMatters": "上游核心硬件价格的剧烈波动已直接外溢为治安与供应链层面的安全挑战。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/ram/soaring-pc-hardware-prices-fuel-workplace-gpu-ram-and-ssd-hardware-theft-in-south-korea-usd128-000-sk-hynix-ram-heist-stolen-battery-plant-ssds-and-warehouse-gpu-theft-detailed"
+        },
+        {
+          "id": "2026-12-30-05",
+          "category": "finance",
+          "title": "谷歌披露遭遇网络安全疏漏：攻击者利用员工凭证窃取 Gemini 模型代码",
+          "summary": "谷歌在一份监管文件中披露，在上周的一次网络安全事件中，攻击者利用某位员工的凭证潜入测试环境，成功盗取了其两款主流 Gemini AI 模型的部分底层代码。目前公司正针对此次泄露展开深入排查与补救。",
+          "whyItMatters": "顶尖大模型的核心资产安全正面临严峻考验，AI 巨头的内部安全防护成为业界关注焦点。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        },
+        {
+          "id": "2026-12-30-06",
+          "category": "finance",
+          "title": "亚洲多国银行遭遇网络攻击导致 2000 万美元未经授权转账，2027 年风控或将收紧",
+          "summary": "近期针对亚洲多家银行的一系列网络攻击事件已导致约 2000 万美元的未经授权转账。分析指出，面对不断升级的黑客攻击手段，金融机构在 2027 年或将实施更严格的转账限额与更长的延迟审批，以保障资金安全。",
+          "whyItMatters": "网络安全威胁的加剧正在迫使传统金融机构牺牲部分转账效率，重塑用户的日常银行业务体验。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "weekday": "星期二",
       "readMinutes": 3,
