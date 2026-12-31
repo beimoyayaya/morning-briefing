@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2026-12-31",
+      "weekday": "星期四",
+      "readMinutes": 3,
+      "headline": "全球 AI 行业迎来巨头路线审视与人形机器人商业化曙光；硬科技领域聚焦芯片走私、Fab 根因分析优化及无人机纪录；财经板块则关注加密货币黑客损失激增、中国工厂活动走势及餐厅破产潮",
+      "items": [
+        {
+          "id": "2026-12-31-01",
+          "category": "ai",
+          "title": "小鹏汽车 CEO 何小鹏：人形机器人业务未来利润有望超越汽车板块",
+          "summary": "小鹏汽车创始人兼 CEO 何小鹏在接受采访时表示，他预计公司旗下的具身人形机器人业务未来将产生比传统汽车业务更高的利润。这一表态凸显了中国造车新势力向人形机器人与 AI 深度融合领域的坚定转型。",
+          "whyItMatters": "折射出车企巨头正加速押注具身智能，探索除汽车主业外的下一个高利润增长引擎。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-more-profitable-than-its-cars/"
+        },
+        {
+          "id": "2026-12-31-02",
+          "category": "ai",
+          "title": "2027 年十大突破性技术前瞻：麻省理工科技评论发布圆桌议程",
+          "summary": "《麻省理工科技评论》公布了 2027 年全球十大突破性技术的圆桌预览议程。该年度榜单旨在梳理对未来一年及数年具有深远影响、能够切实改变人类生产生活的前沿科技方向。",
+          "whyItMatters": "作为科技风向标，该榜单将为新一年的科研投资与技术研发指明核心焦点。",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/"
+        },
+        {
+          "id": "2026-12-31-03",
+          "category": "hardware",
+          "title": "中国芯片走私商被曝通过合法数据中心业务掩护，售出数亿美元受限英伟达芯片",
+          "summary": "调查显示，部分被指控走私 AI 芯片的中国企业同时运营着合法的业务线。这种“合法外壳加非法走私”的复杂模式，为企业获取大量高端 AI 芯片提供了资金与政治背书，也给美国出口管制政策带来了巨大挑战。",
+          "whyItMatters": "揭示了当前国际芯片贸易管制中灰色地带的复杂性与监管漏洞。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips"
+        },
+        {
+          "id": "2026-12-31-04",
+          "category": "hardware",
+          "title": "澳大利亚工程师联合拓竹科技，3D打印流线型四轴无人机创下 451 MPH 速度纪录",
+          "summary": "在 3D 打印机制造商拓竹科技（Bambu Lab）设立的“Let’s Make It Fund”无人机竞赛中，航空工程师 Ben Biggs 设计的子弹头形 3D 打印四轴无人机成功飙出 451 英里/小时的速度，打破世界纪录。",
+          "whyItMatters": "展现了消费级 3D 打印技术与顶尖空气动力学工程结合在极速硬件领域的爆发力。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design"
+        },
+        {
+          "id": "2026-12-31-05",
+          "category": "finance",
+          "title": "2026 年加密货币黑客盗窃损失激增三倍，年度总额创下 100 亿美元新高",
+          "summary": "最新数据显示，2026 年全球加密货币黑客攻击造成的损失较往年暴增，总盗窃金额达到惊人的 91 亿至 100 亿美元的历史最高纪录。其中币安等平台遭遇了较大额度的攻击，且中小规模安全事件也呈全行业蔓延之势。",
+          "whyItMatters": "暴露出Web3生态系统在安全风控和合规治理上面临的严峻挑战，势必推动 2027 年监管进一步收紧。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html"
+        },
+        {
+          "id": "2026-12-31-06",
+          "category": "finance",
+          "title": "2026 年美国餐饮业陷入寒冬，全年破产申请数量创下历史最高纪录",
+          "summary": "根据 BankruptcyData 的统计数据，由于持续的高通胀与成本压力，美国餐饮行业在 2026 年迎来了前所未有的破产潮，全年至少有 790 家餐饮相关企业提交了破产保护申请。",
+          "whyItMatters": "反映出高利率与消费降级环境下，传统实体餐饮服务业正承受巨大的资金链断裂风险。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "weekday": "星期三",
       "readMinutes": 3,
