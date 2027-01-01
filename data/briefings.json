@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2027-01-01",
+      "weekday": "星期五",
+      "readMinutes": 3,
+      "headline": "AI发现公钥密码学漏洞敲响安全警钟；美欧半导体与数据中心政策迎多项变局",
+      "items": [
+        {
+          "id": "2027-01-01-01",
+          "category": "ai",
+          "title": "AI正涌现出连数学专家都感到陌生与惊叹的新数学思路",
+          "summary": "最新研究显示，人工智能在数学领域的应用正不断深入，并开始构思和提出人类专家此前未曾预料到的全新数学思路与方法。这种非传统的数学推导展现了前沿模型突破既有知识边界的潜力。",
+          "whyItMatters": "这标志着AI正从辅助计算向原创性科学发现迈进，未来有望为纯数学和交叉学科研究带来颠覆性突破。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        },
+        {
+          "id": "2027-01-01-02",
+          "category": "ai",
+          "title": "Anthropic因隐蔽扫描软件与数据共享面临用户集体诉讼",
+          "summary": "由于被曝出含有隐蔽扫描软件且将聊天标题及位置数据错误共享给欺诈防范提供商，Anthropic近期遭遇用户集体诉讼。相关原告涵盖了免费版、Pro、Max及Ultra等多个账户梯队的群体。",
+          "whyItMatters": "隐私保护与数据合规已成为大模型厂商面临的重大红线，此类信任危机将直接影响企业级客户的采购选择。",
+          "source": "Hacker News",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "id": "2027-01-01-03",
+          "category": "hardware",
+          "title": "美多部门联合确认AI发现公钥密码学漏洞，敦促私营部门加速迁移",
+          "summary": "美国NSA、CISA和NIST联合发布警告，确认AI技术已成功发现公钥密码学中的潜在漏洞。相关部门敦促私营部门加速向后量子密码学过渡，各大浏览器也正准备淘汰旧有证书。",
+          "whyItMatters": "这是官方首次确认AI在密码安全领域的实质性威胁，将极大加速全球网络安全体系向后量子时代的过渡步伐。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027"
+        },
+        {
+          "id": "2027-01-01-04",
+          "category": "hardware",
+          "title": "借助高NA EUV技术，1nm级芯片实现曲面金属互连以提升频率",
+          "summary": "三星电子、imec与ASML近日联合展示了复杂的曲面金属互连技术，打破了传统仅允许直线布线的限制。早期设计研究表明，该技术在1nm级工艺上可实现约2.5%的芯片频率增益。",
+          "whyItMatters": "曲面互连突破了传统光刻与布线的几何限制，为延续摩尔定律和优化超先进芯片性能开辟了全新的工程路径。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process"
+        },
+        {
+          "id": "2027-01-01-05",
+          "category": "finance",
+          "title": "特朗普宣布将加拿大汽车关税大幅提升至 35%",
+          "summary": "白宫宣布对来自加拿大的汽车产品实施高达35%的最新关税动作。美方称此举是为了回应加方损害美国国家安全的相关行动。",
+          "whyItMatters": "北美汽车供应链及跨国车企的成本结构将面临剧烈冲击，区域贸易摩擦正向核心制造板块深度蔓延。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+        },
+        {
+          "id": "2027-01-01-06",
+          "category": "finance",
+          "title": "地缘政治担忧加剧，国际油价创下五年来最大年度涨幅",
+          "summary": "随着地缘政治紧张局势升级以及红海等关键航运通道面临威胁，国际原油期货价格在年底录得显著上涨。市场正密切评估未来供应链中断对全球宏观经济的潜在影响。",
+          "whyItMatters": "能源价格的持续高位运行将加大全球央行在2027年应对通胀的难度，并对大宗商品市场投资产生深远影响。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "weekday": "星期四",
       "readMinutes": 3,
