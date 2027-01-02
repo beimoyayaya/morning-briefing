@@ -24,6 +24,68 @@
   ],
   "issues": [
     {
+      "date": "2027-01-02",
+      "weekday": "星期六",
+      "readMinutes": 3,
+      "headline": "美国宣布对伊朗实施军事打击加剧地缘动荡；纽约州RAISE法案正式生效强化AI巨头监管；AMD下代RDNA 5架构及散热新星AirJet Mini G3引关注",
+      "items": [
+        {
+          "id": "2027-01-02-01",
+          "category": "ai",
+          "title": "AI 展现全新数学探索能力，专家直言其思路“陌生且惊叹”",
+          "summary": "近期观察显示，人工智能在数学领域正展现出自主提出创新思路的能力，甚至构思出令数学界专家感到陌生和惊叹的全新数学类型。这表明AI不仅局限于归纳已知知识，更在基础逻辑和抽象推演上取得了突破。",
+          "whyItMatters": "标志着AI正从辅助工具向科学发现的共创者演进，有望在长久困扰人类的高阶数学与算法难题上开辟新径。",
+          "source": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        },
+        {
+          "id": "2027-01-02-02",
+          "category": "ai",
+          "title": "纽约州 RAISE 法案正式生效，对顶尖 AI 实验室实施强制安全报告",
+          "summary": "随着 2025 年通过的 RAISE 法案于周五正式生效，OpenAI、Anthropic、谷歌和 Meta 等六大主流 AI 实验室面临更严格的安全性与事故报告监管要求。新法旨在防范前沿大模型可能带来的系统性风险。",
+          "whyItMatters": "标志着美国地方层面对前沿AI的监管正在法治化，合规成本与监管压力将进一步向头部大模型企业集中。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+        },
+        {
+          "id": "2027-01-02-03",
+          "category": "hardware",
+          "title": "AMD 下代 RDNA 5 显卡驱动暗示规模翻倍，计算单元最高可达 192 个",
+          "summary": "硬件分析人员在 AMD 最新的 Adrenalin 26.12.1 内核驱动中发现，其下一代 RDNA 5 架构最高或支持 12 个着色引擎及高达 192 个计算单元，计算资源达到现有 RX 9070 XT 旗舰的三倍。",
+          "whyItMatters": "预示着AMD在未来高端显卡架构上正酝酿重大性能跃升，意在重塑旗舰级GPU的市场竞争格局。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192"
+        },
+        {
+          "id": "2027-01-02-04",
+          "category": "hardware",
+          "title": "Frore 发布第三代无风扇固态散热器 AirJet Mini G3，性能翻倍",
+          "summary": "Frore Systems 推出了第三代固态主动散热设备 AirJet Mini G3。该芯片级MEMS散热器在仅 2.75mm 厚度的体积内可提供 10W 的热量消散能力，风量较前代翻倍且功耗降低 40%。",
+          "whyItMatters": "为超薄笔记本及便携硬件的无风扇散热提供了更具爆发力的固态解决方案，有望彻底改变移动设备的温控设计。",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab"
+        },
+        {
+          "id": "2027-01-02-05",
+          "category": "finance",
+          "title": "美国总统特朗普宣布对伊朗实施空袭，中东地缘政治风险急剧飙升",
+          "summary": "美国总统特朗普于周五公开确认美军已对伊朗目标发动空袭，并警告德黑兰若进行报复将面临基础设施毁灭性打击。伊朗官方媒体随后报道了首都及多地传出爆炸声，中东紧张局势进一步升级。",
+          "whyItMatters": "地缘政治冲突骤然加剧，将直接对全球能源供给、国际油价及避险资产走势产生剧烈冲击。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+        },
+        {
+          "id": "2027-01-02-06",
+          "category": "finance",
+          "title": "气象机构警示数十年来最强“厄尔尼诺”或推高 2027 全球食品与航运成本",
+          "summary": "受 1950 年以来最强厄尔尼诺现象影响，全球农作物生产和关键货运航线正面临严峻扰动。经济分析预测，极端天气将在 2027 年显著推高全球海运成本以及整体食品价格通胀。",
+          "whyItMatters": "供应链和农业成本的潜在跳涨，将对全球宏观经济复苏以及各国的通胀治理带来新的严峻挑战。",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html"
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "weekday": "星期五",
       "readMinutes": 3,
